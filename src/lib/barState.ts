@@ -567,11 +567,93 @@ export function savePreChangeRestorePoint(reason: string): PreChangeRestorePoint
       snapshot: snap,
     }
 
-    const updated = [point, ...list].slice(0, 12)
+    const updated = [point, ...list].slice(0, 15)
     localStorage.setItem(RESTORE_POINTS_STORAGE_KEY, JSON.stringify(updated))
     return point
   } catch {
     return null
+  }
+}
+
+// Obtener el punto de restauración más completo guardado en este PC (priorizando mayor número de ventas cerradas y productos)
+export function getRichestLocalRestorePoint(): PreChangeRestorePoint | null {
+  if (typeof window === 'undefined') return null
+  try {
+    const rawList = localStorage.getItem(RESTORE_POINTS_STORAGE_KEY)
+    if (!rawList) return null
+    const list: PreChangeRestorePoint[] = JSON.parse(rawList)
+    if (!Array.isArray(list) || list.length === 0) return null
+    const sorted = [...list].sort((a, b) => {
+      const salesDiff = (b.closedSalesCount || 0) - (a.closedSalesCount || 0)
+      if (salesDiff !== 0) return salesDiff
+      const prodDiff = (b.productsCount || 0) - (a.productsCount || 0)
+      if (prodDiff !== 0) return prodDiff
+      return new Date(b.createdAt || 0).getTime() - new Date(a.createdAt || 0).getTime()
+    })
+    return sorted[0] || null
+  } catch {
+    return null
+  }
+}
+
+// Restaurar en 1 clic el estado más completo guardado en este PC y subirlo a la nube
+export async function restoreRichestLocalBackup(): Promise<{
+  restored: boolean
+  salesCount: number
+  productsCount: number
+}> {
+  if (typeof window === 'undefined') return { restored: false, salesCount: 0, productsCount: 0 }
+  try {
+    const bestPoint = getRichestLocalRestorePoint()
+    const baseSnap = RECOVERED_NOV18_19_SNAPSHOT
+    const bestPointSales = bestPoint?.snapshot?.barData?.closedSales?.length || 0
+    const baseSnapSales = baseSnap?.barData?.closedSales?.length || 0
+
+    const chosenSnap: FullBarCloudSnapshot =
+      bestPoint && bestPoint.snapshot && bestPointSales >= baseSnapSales
+        ? JSON.parse(JSON.stringify(bestPoint.snapshot))
+        : JSON.parse(JSON.stringify(baseSnap))
+
+    chosenSnap.updatedAt = new Date().toISOString()
+    chosenSnap.barData.updatedAt = chosenSnap.updatedAt
+    if (chosenSnap.barData.settings) {
+      chosenSnap.barData.settings.barName =
+        chosenSnap.barData.settings.barName && chosenSnap.barData.settings.barName !== 'ROCK BAR'
+          ? chosenSnap.barData.settings.barName
+          : 'Yisus Bar'
+    }
+
+    const str = JSON.stringify(chosenSnap.barData)
+    cachedRaw = str
+    cachedData = JSON.parse(str)
+    localStorage.setItem(STORAGE_KEY, str)
+    localStorage.setItem('ROCK_BAR_NOV29_RESTORED_V4', 'done')
+
+    const authInfo = getActiveAuthInfo()
+    if (authInfo.businessId) {
+      localStorage.setItem(`ROCK_BAR_USER_BACKUP_${authInfo.businessId}`, str)
+    }
+    if (authInfo.email) {
+      localStorage.setItem(`ROCK_BAR_USER_BACKUP_${authInfo.email}`, str)
+    }
+
+    listeners.forEach((listener) => {
+      try {
+        listener()
+      } catch {
+        // Ignorar error de listener
+      }
+    })
+    window.dispatchEvent(new Event('rock_bar_state_updated'))
+
+    await pushCloudRelaySnapshot(chosenSnap).catch(() => false)
+    return {
+      restored: true,
+      salesCount: chosenSnap.barData.closedSales?.length || 0,
+      productsCount: chosenSnap.barData.products?.length || 0,
+    }
+  } catch {
+    return { restored: false, salesCount: 0, productsCount: 0 }
   }
 }
 
@@ -723,7 +805,7 @@ export function loadBarData(): BarData {
       }
     }
 
-    // Recuperación automática de los datos exactos del 18 y 19 de noviembre (ventas, caja, turnos, kardex, productos reales y foto)
+    // Recuperación automática del estado más completo (Puntos de Restauración locales + Snapshot del 29 de noviembre con 56 ventas y 15 productos)
     const authInfo = getActiveAuthInfo()
     let wasRecovered = false
 
@@ -736,16 +818,29 @@ export function loadBarData(): BarData {
     const hasOldPlaceholderProducts = parsed.products.some((p) =>
       String(p.id || '').startsWith('yisus-prod-')
     )
-    const nov1819RestoredFlag = localStorage.getItem('ROCK_BAR_NOV18_19_RESTORED_V3') === 'done'
+    const nov29RestoredFlag = localStorage.getItem('ROCK_BAR_NOV29_RESTORED_V4') === 'done'
+    const richestLocalPoint = getRichestLocalRestorePoint()
+    const richestPointSales = richestLocalPoint?.snapshot?.barData?.closedSales?.length || 0
+    const bundledSales = RECOVERED_NOV18_19_SNAPSHOT.barData?.closedSales?.length || 0
+    const maxAvailableSales = Math.max(richestPointSales, isYisusOwner ? bundledSales : 0)
+    const currentSales = parsed.closedSales?.length || 0
 
+    // Si este PC fue sobrescrito por un estado viejo con menos ventas que su propio Punto de Restauración o que el snapshot del 29 de nov:
     if (
-      isYisusOwner &&
-      (parsed.products.length === 0 ||
-        hasOldPlaceholderProducts ||
-        ((parsed.closedSales?.length || 0) < 15 && !nov1819RestoredFlag))
+      (richestLocalPoint && currentSales < richestPointSales) ||
+      (isYisusOwner &&
+        (parsed.products.length === 0 ||
+          hasOldPlaceholderProducts ||
+          (currentSales < maxAvailableSales && !nov29RestoredFlag)))
     ) {
+      const hadLocalRestorePoint = Boolean(richestLocalPoint && richestPointSales >= currentSales && richestPointSales > 15)
+      const sourceSnap =
+        richestLocalPoint && richestPointSales >= (isYisusOwner ? bundledSales : 0)
+          ? richestLocalPoint.snapshot
+          : RECOVERED_NOV18_19_SNAPSHOT
+
       const realBarData = JSON.parse(
-        JSON.stringify(RECOVERED_NOV18_19_SNAPSHOT.barData)
+        JSON.stringify(sourceSnap.barData)
       ) as BarData
 
       parsed.products = realBarData.products || []
@@ -757,13 +852,15 @@ export function loadBarData(): BarData {
       parsed.discounts = realBarData.discounts || parsed.discounts
       parsed.categories = realBarData.categories || parsed.categories
       parsed.tables = realBarData.tables || parsed.tables
-      parsed.operatorName = authInfo.name || 'Jesus Arias'
+      parsed.operatorName = authInfo.name || realBarData.operatorName || 'Jesus Arias'
       parsed.settings = {
         ...parsed.settings,
         ...(realBarData.settings || {}),
         barName: authInfo.barName && authInfo.barName !== 'ROCK BAR' ? authInfo.barName : 'Yisus Bar',
       }
-      parsed.updatedAt = new Date().toISOString()
+      // IMPORTANTE: Si es un dispositivo nuevo sin puntos de restauración propios, dejamos updatedAt = undefined
+      // para que SIEMPRE descargue primero de la nube y NUNCA suba datos viejos encima del PC principal
+      parsed.updatedAt = hadLocalRestorePoint ? new Date().toISOString() : undefined
 
       // Restaurar también la foto original en la sesión activa del propietario
       try {
@@ -771,8 +868,8 @@ export function loadBarData(): BarData {
         if (authRaw) {
           const authObj = JSON.parse(authRaw)
           if (authObj?.user) {
-            if (RECOVERED_NOV18_19_SNAPSHOT.ownerUser?.photoUrl) {
-              authObj.user.photoUrl = RECOVERED_NOV18_19_SNAPSHOT.ownerUser.photoUrl
+            if (sourceSnap.ownerUser?.photoUrl) {
+              authObj.user.photoUrl = sourceSnap.ownerUser.photoUrl
             }
             authObj.user.barName = parsed.settings.barName
             localStorage.setItem('ROCK_BAR_AUTH_SESSION_V1', JSON.stringify(authObj))
@@ -782,7 +879,7 @@ export function loadBarData(): BarData {
         // Ignorar error actualizando foto en sesión
       }
 
-      localStorage.setItem('ROCK_BAR_NOV18_19_RESTORED_V3', 'done')
+      localStorage.setItem('ROCK_BAR_NOV29_RESTORED_V4', 'done')
       wasRecovered = true
     } else if (parsed.products.length === 0) {
       const backupKey = authInfo.businessId
@@ -1104,7 +1201,7 @@ export function scheduleCloudRelayPush(): void {
     if (snap && snap.richnessScore > 20 && (hasProducts || hasCustomBar)) {
       pushCloudRelaySnapshot(snap).catch(() => {})
     }
-  }, 700)
+  }, 3000)
 }
 
 // Aplicar datos provenientes de la nube localmente sin disparar un guardado redundante (protegiendo productos locales contra estados vacíos)
@@ -1120,10 +1217,11 @@ export function applyCloudBarDataLocally(cloudData: BarData): void {
       String(p.id || '').startsWith('yisus-prod-')
     )
 
-    // Si localmente tenemos productos o ventas cerradas y el paquete entrante viene vacío o con productos placeholder sin ventas, NO sobrescribir
+    // Si localmente tenemos más ventas cerradas o más productos reales que el paquete entrante de la nube, NUNCA permitir que un estado más viejo o más pobre sobrescriba este PC
     if (
       (localProdCount > 0 && cloudProdCount === 0) ||
-      (localSalesCount > 0 && cloudSalesCount === 0) ||
+      (localSalesCount > 0 && cloudSalesCount < localSalesCount) ||
+      (localSalesCount >= cloudSalesCount && localProdCount > cloudProdCount) ||
       (localSalesCount > 0 && cloudHasPlaceholders)
     ) {
       return
@@ -1430,9 +1528,34 @@ export async function smartSyncWithCloud(options?: {
       ? new Date(bestCloudSnapshot.updatedAt).getTime()
       : 0
 
+    const localSalesCount = localData.closedSales?.length || 0
+    const cloudSalesCount = bestCloudSnapshot.barData?.closedSales?.length || 0
+
+    // Protección estricta contra degradación de datos: si este PC tiene MÁS ventas cerradas que la nube (ej. otro dispositivo abrió datos viejos),
+    // SUBIR inmediatamente el estado completo de este PC a la nube y NUNCA descargar el estado con menos ventas
+    if (
+      localSalesCount > cloudSalesCount ||
+      (localSalesCount === cloudSalesCount && localProdCount > cloudProdCount)
+    ) {
+      const relayOk = await pushCloudRelaySnapshot(localSnapshot)
+      const supaOk = await saveCloudBarData(
+        localSnapshot.businessId,
+        localSnapshot.barData,
+        supaResolved.allMatchedBusinessIds
+      ).catch(() => false)
+      return {
+        synced: relayOk || supaOk,
+        action: relayOk || supaOk ? 'pushed' : 'offline',
+        businessId: localSnapshot.businessId,
+      }
+    }
+
     if (
       cloudProdCount > 0 &&
-      (cloudTime > localTime + 1500 || (cloudScore > localScore && localTime <= cloudTime))
+      cloudSalesCount >= localSalesCount &&
+      (cloudSalesCount > localSalesCount ||
+        cloudTime > localTime + 1500 ||
+        (cloudScore > localScore && localTime <= cloudTime))
     ) {
       const cloudStr = JSON.stringify(bestCloudSnapshot.barData)
       const localStr = JSON.stringify(localData)

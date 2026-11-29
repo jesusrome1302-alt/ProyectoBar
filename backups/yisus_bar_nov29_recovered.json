@@ -1,0 +1,3361 @@
+{
+  "version": 3,
+  "updatedAt": "2026-11-29T09:26:51.020Z",
+  "richnessScore": 40958,
+  "businessId": "2151228e-d35e-470a-930f-59ca9b79f8bd",
+  "ownerUser": {
+    "id": "76ea144e-071b-4f40-b4b5-2e1e5ee47c23",
+    "name": "Jesus Arias",
+    "email": "jesusrome1302@gmail.com",
+    "role": "owner",
+    "roleTitle": "Propietario (Yisus Bar)",
+    "avatar": "JA",
+    "pin": "1323",
+    "barName": "Yisus Bar",
+    "phone": "3028333402",
+    "city": "Cucuta",
+    "businessId": "2151228e-d35e-470a-930f-59ca9b79f8bd",
+    "photoUrl": "data:image/webp;base64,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"
+  },
+  "barUsers": [
+    {
+      "id": "76ea144e-071b-4f40-b4b5-2e1e5ee47c23",
+      "name": "Jesus Arias",
+      "email": "jesusrome1302@gmail.com",
+      "role": "owner",
+      "roleTitle": "Propietario (Yisus Bar)",
+      "avatar": "JA",
+      "pin": "1323",
+      "barName": "Yisus Bar",
+      "phone": "3028333402",
+      "city": "Cucuta",
+      "businessId": "2151228e-d35e-470a-930f-59ca9b79f8bd"
+    }
+  ],
+  "barData": {
+    "cash": {
+      "initialCash": 0,
+      "cashSales": 621000,
+      "electronicSales": 503500,
+      "expenses": 43000,
+      "expectedCash": 578000,
+      "status": "open",
+      "openedAt": "07:26 p. m.",
+      "currentSessionId": "ses-1795911992968"
+    },
+    "tables": [
+      {
+        "id": 2,
+        "name": "Mesa 2",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 3,
+        "name": "Mesa 3",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 4,
+        "name": "Mesa 4",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 5,
+        "name": "Mesa 5",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 6,
+        "name": "Mesa 6",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 7,
+        "name": "Mesa 7",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 8,
+        "name": "Mesa 8",
+        "paid": 0,
+        "items": [],
+        "total": 0,
+        "status": "available",
+        "pending": 0,
+        "capacity": 4,
+        "operator": "Administrador",
+        "payments": []
+      },
+      {
+        "id": 9,
+        "name": "Mesa 9",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 10,
+        "name": "Mesa 10",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 11,
+        "name": "Mesa 17",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 12,
+        "name": "Mesa 11",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 13,
+        "name": "Mesa 12",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 14,
+        "name": "banda",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 15,
+        "name": "Felipe y amigo",
+        "capacity": 4,
+        "status": "occupied",
+        "openedAt": "09:37 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912586598",
+            "name": "Lata Michelob",
+            "quantity": 5,
+            "unitPrice": 4500,
+            "subtotal": 22500
+          },
+          {
+            "productId": "prod-1795657568076",
+            "name": "Soda Hatsu",
+            "quantity": 1,
+            "unitPrice": 6000,
+            "subtotal": 6000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 13,
+            "unitPrice": 1500,
+            "subtotal": 19500
+          },
+          {
+            "productId": "prod-1795912726663",
+            "name": "Agua Botella",
+            "quantity": 4,
+            "unitPrice": 3000,
+            "subtotal": 12000
+          },
+          {
+            "productId": "prod-1795912628997",
+            "name": "Stella Artois Personal",
+            "quantity": 2,
+            "unitPrice": 7000,
+            "subtotal": 14000
+          }
+        ],
+        "payments": [],
+        "total": 74000,
+        "paid": 0,
+        "pending": 74000
+      },
+      {
+        "id": 16,
+        "name": "Mesa 15",
+        "capacity": 4,
+        "status": "available",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "total": 0,
+        "paid": 0,
+        "pending": 0
+      },
+      {
+        "id": 17,
+        "name": "Mesa 16",
+        "capacity": 4,
+        "status": "occupied",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 10,
+            "unitPrice": 1500,
+            "subtotal": 15000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 5,
+            "unitPrice": 9000,
+            "subtotal": 45000
+          }
+        ],
+        "payments": [],
+        "total": 60000,
+        "paid": 0,
+        "pending": 60000,
+        "customerName": "Pacho",
+        "openedAt": "11:02 p. m."
+      }
+    ],
+    "products": [
+      {
+        "name": "COVER",
+        "category": "Sin Alcohol",
+        "price": 5000,
+        "cost": 0,
+        "stock": 72,
+        "stock_nevera": 0,
+        "stock_bodega": 72,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-414664",
+        "id": "prod-1795913260868",
+        "active": true
+      },
+      {
+        "name": "Cebollitas picantes",
+        "category": "Snacks",
+        "price": 9000,
+        "cost": 6000,
+        "stock": 14,
+        "stock_nevera": 2,
+        "stock_bodega": 12,
+        "min_stock_nevera": 0,
+        "min_stock": 10,
+        "barcode": "SKU-398205",
+        "id": "prod-1795912820956",
+        "active": true
+      },
+      {
+        "name": "Papas limon",
+        "category": "Snacks",
+        "price": 9000,
+        "cost": 6000,
+        "stock": 12,
+        "stock_nevera": 0,
+        "stock_bodega": 12,
+        "min_stock_nevera": 0,
+        "min_stock": 10,
+        "barcode": "SKU-705234",
+        "id": "prod-1795912796517",
+        "active": true
+      },
+      {
+        "name": "Doritos",
+        "category": "Snacks",
+        "price": 10000,
+        "cost": 6000,
+        "stock": 13,
+        "stock_nevera": 1,
+        "stock_bodega": 12,
+        "min_stock_nevera": 0,
+        "min_stock": 10,
+        "barcode": "SKU-216120",
+        "id": "prod-1795912774786",
+        "active": true
+      },
+      {
+        "name": "Agua Botella",
+        "category": "Sin Alcohol",
+        "price": 3000,
+        "cost": 6000,
+        "stock": 1,
+        "stock_nevera": 1,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-744763",
+        "id": "prod-1795912726663",
+        "active": true
+      },
+      {
+        "name": "Club Colombia Lata Dorada",
+        "category": "Cervezas",
+        "price": 6000,
+        "cost": 3500,
+        "stock": 16,
+        "stock_nevera": 16,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-446615",
+        "id": "prod-1795912672755",
+        "active": true
+      },
+      {
+        "name": "Stella Artois Personal",
+        "category": "Cervezas",
+        "price": 7000,
+        "cost": 5000,
+        "stock": 14,
+        "stock_nevera": 14,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-862880",
+        "id": "prod-1795912628997",
+        "active": true
+      },
+      {
+        "name": "Lata Michelob",
+        "category": "Cervezas",
+        "price": 4500,
+        "cost": 2000,
+        "stock": 59,
+        "stock_nevera": 59,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-548766",
+        "id": "prod-1795912586598",
+        "active": true
+      },
+      {
+        "name": "Soda Hatsu",
+        "category": "Sin Alcohol",
+        "price": 6000,
+        "cost": 4000,
+        "stock": 0,
+        "stock_nevera": 0,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-707425",
+        "id": "prod-1795657568076",
+        "active": true
+      },
+      {
+        "name": "CERVEZA AGUILA LATA",
+        "category": "Cervezas",
+        "price": 4500,
+        "cost": 0,
+        "stock": 3,
+        "stock_nevera": 3,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-775974",
+        "id": "prod-1795054141245",
+        "active": true
+      },
+      {
+        "name": "CIGARROS",
+        "category": "Sin Alcohol",
+        "price": 1500,
+        "cost": 500,
+        "stock": 60,
+        "stock_nevera": 0,
+        "stock_bodega": 60,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-316670",
+        "id": "prod-1795048516365",
+        "active": true
+      },
+      {
+        "name": "CLUB COLOMBIA",
+        "category": "Cervezas",
+        "price": 10000,
+        "cost": 6000,
+        "stock": 1,
+        "stock_nevera": 1,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-640185",
+        "id": "prod-1795048471646",
+        "active": true
+      },
+      {
+        "name": "AGUILA LIGHT",
+        "category": "Cervezas",
+        "price": 9000,
+        "cost": 6000,
+        "stock": 14,
+        "stock_nevera": 14,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-242696",
+        "id": "prod-1795048437588",
+        "active": true
+      },
+      {
+        "name": "AGUILA ORIGINAL 750",
+        "category": "Cervezas",
+        "price": 9000,
+        "cost": 6000,
+        "stock": 47,
+        "stock_nevera": 47,
+        "stock_bodega": 0,
+        "min_stock_nevera": 6,
+        "min_stock": 10,
+        "barcode": "SKU-995775",
+        "id": "prod-1795048415616",
+        "active": true
+      },
+      {
+        "id": "prod-1794084434457",
+        "cost": 5000,
+        "name": "POKER 750",
+        "price": 9000,
+        "stock": 2,
+        "active": true,
+        "barcode": "SKU-948339",
+        "category": "Cervezas",
+        "min_stock": 5,
+        "stock_bodega": 0,
+        "stock_nevera": 2,
+        "min_stock_nevera": 5
+      }
+    ],
+    "sessions": [
+      {
+        "id": "ses-1795738094588",
+        "openedAt": "Hoy, 07:08 p. m.",
+        "closedAt": "Hoy, 07:26 p. m.",
+        "operator": "Jesus Arias",
+        "initialCash": 0,
+        "cashSales": 142000,
+        "electronicSales": 27000,
+        "expenses": 0,
+        "expectedCash": 142000,
+        "actualCash": 142000,
+        "difference": 0,
+        "notes": "Cuadre exacto sin novedades.",
+        "status": "closed"
+      },
+      {
+        "id": "ses-1795133628449",
+        "openedAt": "Hoy, 07:13 p. m.",
+        "closedAt": "Hoy, 07:07 p. m.",
+        "operator": "Jesus Arias",
+        "initialCash": 0,
+        "cashSales": 122500,
+        "electronicSales": 436500,
+        "expenses": 0,
+        "expectedCash": 122500,
+        "actualCash": 122500,
+        "difference": 0,
+        "notes": "Cuadre exacto sin novedades.",
+        "status": "closed"
+      },
+      {
+        "id": "ses-1795048305125",
+        "openedAt": "Hoy, 07:31 p. m.",
+        "closedAt": "Hoy, 03:39 p. m.",
+        "operator": "Administrador",
+        "initialCash": 0,
+        "cashSales": 40000,
+        "electronicSales": 48000,
+        "expenses": 15000,
+        "expectedCash": 25000,
+        "actualCash": 25000,
+        "difference": 0,
+        "notes": "Cuadre exacto sin novedades.",
+        "status": "closed"
+      },
+      {
+        "id": "ses-1794080788061",
+        "openedAt": "Hoy, 02:46 p. m.",
+        "closedAt": "Hoy, 07:31 p. m.",
+        "operator": "Administrador",
+        "initialCash": 150000,
+        "cashSales": 10000,
+        "electronicSales": 0,
+        "expenses": 0,
+        "expectedCash": 160000,
+        "actualCash": 160000,
+        "difference": 0,
+        "notes": "Cuadre exacto sin novedades.",
+        "status": "closed"
+      }
+    ],
+    "settings": {
+      "barName": "Yisus Bar",
+      "nit": "900.123.456-7",
+      "address": "Calle 10 # 40-20, Medellín",
+      "phone": "+57 (4) 444-1234",
+      "footerText": "¡Gracias por tu visita a Rock Bar! El rock nunca muere.",
+      "tipPercentage": 10,
+      "taxPercentage": 8,
+      "businessType": "Rock Bar & Pub",
+      "themePreset": "lounge-cyan",
+      "brandIcon": "🔥",
+      "slogan": "Control en tiempo real de mesas, pedidos, cobros e inventario.",
+      "logoUrl": "data:image/webp;base64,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"
+    },
+    "discounts": [
+      {
+        "id": "preset-hh-2x1",
+        "name": "Happy Hour 2x1 Cócteles (50%)",
+        "description": "50% OFF en Cócteles durante horario de Happy Hour",
+        "type": "percentage",
+        "value": 50,
+        "scope": "category",
+        "categoryName": "Cócteles",
+        "isHappyHour": true,
+        "startTime": "16:00",
+        "endTime": "20:00",
+        "days": [
+          "Jue",
+          "Vie",
+          "Sáb"
+        ],
+        "businessTypeTag": "Predeterminado • Coctelería",
+        "isPreset": true,
+        "active": false
+      },
+      {
+        "id": "preset-hh-cervezas",
+        "name": "Happy Hour Cervezas (-20%)",
+        "description": "20% de descuento en toda la categoría de Cervezas",
+        "type": "percentage",
+        "value": 20,
+        "scope": "category",
+        "categoryName": "Cervezas",
+        "isHappyHour": true,
+        "startTime": "17:00",
+        "endTime": "21:00",
+        "days": [
+          "Mié",
+          "Jue",
+          "Vie"
+        ],
+        "businessTypeTag": "Predeterminado • Cervecería",
+        "isPreset": true,
+        "active": true
+      },
+      {
+        "id": "preset-desc-10",
+        "name": "Cliente Frecuente / VIP (10%)",
+        "description": "10% de descuento general sobre el total de la cuenta",
+        "type": "percentage",
+        "value": 10,
+        "scope": "all",
+        "isHappyHour": false,
+        "businessTypeTag": "Predeterminado • General",
+        "isPreset": true,
+        "active": false
+      },
+      {
+        "id": "preset-desc-15",
+        "name": "Promo Cumpleañero / Grupo (15%)",
+        "description": "15% de descuento especial para reservas y cumpleañeros",
+        "type": "percentage",
+        "value": 15,
+        "scope": "all",
+        "isHappyHour": false,
+        "businessTypeTag": "Predeterminado • Eventos",
+        "isPreset": true,
+        "active": false
+      },
+      {
+        "id": "preset-cortesia",
+        "name": "Bono Cortesía de la Casa ($10.000)",
+        "description": "Descuento fijo de $10.000 COP autorizado por administración",
+        "type": "fixed",
+        "value": 10000,
+        "scope": "all",
+        "isHappyHour": false,
+        "businessTypeTag": "Predeterminado • Cortesía",
+        "isPreset": true,
+        "active": false
+      },
+      {
+        "name": "HAPPY HOUR",
+        "description": "Happy Hour de $ 1.500 (Rock Bar & Pub)",
+        "type": "fixed_price",
+        "value": 1500,
+        "scope": "category",
+        "categoryName": "Cervezas",
+        "isHappyHour": true,
+        "startTime": "19:00",
+        "endTime": "22:00",
+        "days": [
+          "Jue",
+          "Vie",
+          "Mié",
+          "Mar"
+        ],
+        "businessTypeTag": "Rock Bar & Pub",
+        "active": true,
+        "id": "disc-1795134571918",
+        "isPreset": false
+      },
+      {
+        "name": "happy hour",
+        "description": "Happy Hour de 16% (Rock Bar & Pub)",
+        "type": "percentage",
+        "value": 16,
+        "scope": "category",
+        "categoryName": "Cervezas",
+        "isHappyHour": true,
+        "startTime": "19:00",
+        "endTime": "22:00",
+        "days": [
+          "Jue",
+          "Vie",
+          "Mié",
+          "Mar"
+        ],
+        "businessTypeTag": "Rock Bar & Pub",
+        "active": true,
+        "id": "disc-1795143285250",
+        "isPreset": false
+      }
+    ],
+    "movements": [
+      {
+        "id": "mov-1795942703041",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 8",
+        "amount": 27000,
+        "time": "03:58 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795942560040",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 4",
+        "amount": 93500,
+        "time": "03:56 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795942385832",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 7",
+        "amount": 103500,
+        "time": "03:53 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795941224522",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 6",
+        "amount": 28000,
+        "time": "03:33 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795941209408",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 15",
+        "amount": 33000,
+        "time": "03:33 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795941149705",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 5",
+        "amount": 18000,
+        "time": "03:32 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795940694807",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 6",
+        "amount": 20000,
+        "time": "03:24 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795940225235",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 42000,
+        "time": "03:17 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795939220737",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 5",
+        "amount": 18000,
+        "time": "03:00 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795939141347",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 11",
+        "amount": 68000,
+        "time": "02:59 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795937956936",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 11",
+        "amount": 40000,
+        "time": "02:39 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795934848519",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 12",
+        "amount": 18000,
+        "time": "01:47 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795934480666",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 27000,
+        "time": "01:41 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795931958941",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 6",
+        "amount": 9000,
+        "time": "12:59 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795930442830",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 12",
+        "amount": 55000,
+        "time": "12:34 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795930363280",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 17",
+        "amount": 9000,
+        "time": "12:32 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795930016194",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 17",
+        "amount": 31000,
+        "time": "12:26 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795929884609",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 6000,
+        "time": "12:24 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795929335454",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 7",
+        "amount": 60000,
+        "time": "12:15 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795929167833",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo banda",
+        "amount": 43500,
+        "time": "12:12 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795929053847",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 9",
+        "amount": 10000,
+        "time": "12:10 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795928911598",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 10",
+        "amount": 42000,
+        "time": "12:08 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795928682218",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 83000,
+        "time": "12:04 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795928228047",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 8",
+        "amount": 18500,
+        "time": "11:57 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795927137780",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 5",
+        "amount": 4500,
+        "time": "11:38 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795926784855",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 5",
+        "amount": 90000,
+        "time": "11:33 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795926185721",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 6",
+        "amount": 28000,
+        "time": "11:23 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795926165623",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 3",
+        "amount": 23000,
+        "time": "11:22 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795924220742",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 16",
+        "amount": 9000,
+        "time": "10:50 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795924087791",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 16",
+        "amount": 9000,
+        "time": "10:48 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795918986200",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 7",
+        "amount": 5000,
+        "time": "09:23 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795913480498",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 10000,
+        "time": "07:51 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795913314315",
+        "type": "out",
+        "category": "Otros Gastos",
+        "description": "ejemplo",
+        "amount": -43000,
+        "time": "07:48 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795912473612",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 28000,
+        "time": "07:34 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795912320588",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 15000,
+        "time": "07:32 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795911992968",
+        "type": "in",
+        "category": "Base Inicial",
+        "description": "Apertura de turno (Base: $ 0)",
+        "amount": 0,
+        "time": "07:26 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795911981261",
+        "type": "out",
+        "category": "Arqueo de Cierre",
+        "description": "Cierre de turno: Contado $ 142.000 (Cuadre exacto)",
+        "amount": 0,
+        "time": "07:26 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795911971291",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 4",
+        "amount": 27000,
+        "time": "07:26 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795911955600",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 5",
+        "amount": 36000,
+        "time": "07:25 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795762037243",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 5",
+        "amount": 36000,
+        "time": "01:47 a. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795754456954",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 4",
+        "amount": 9000,
+        "time": "11:40 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795754450357",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 3",
+        "amount": 18000,
+        "time": "11:40 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795743167816",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 37000,
+        "time": "08:32 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795741873466",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 6000,
+        "time": "08:11 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795738094588",
+        "type": "in",
+        "category": "Base Inicial",
+        "description": "Apertura de turno (Base: $ 0)",
+        "amount": 0,
+        "time": "07:08 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795738069867",
+        "type": "out",
+        "category": "Arqueo de Cierre",
+        "description": "Cierre de turno: Contado $ 122.500 (Cuadre exacto)",
+        "amount": 0,
+        "time": "07:07 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795666309363",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 27000,
+        "time": "11:11 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795666296472",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 3",
+        "amount": 27000,
+        "time": "11:11 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795660562809",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 20000,
+        "time": "09:36 p. m.",
+        "user": "Jesus Arias"
+      },
+      {
+        "id": "mov-1795158712054",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 3000,
+        "time": "02:11 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795158621261",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 45000,
+        "time": "02:10 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795157689008",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 6",
+        "amount": 93000,
+        "time": "01:54 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795154481486",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 27000,
+        "time": "01:01 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795151462064",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 5",
+        "amount": 9000,
+        "time": "12:11 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795149212703",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 146500,
+        "time": "11:33 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795149076368",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 40000,
+        "time": "11:31 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795145810871",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 5",
+        "amount": 30000,
+        "time": "10:36 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795143396240",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 6",
+        "amount": 22500,
+        "time": "09:56 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795133691809",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 4",
+        "amount": 69000,
+        "time": "07:14 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795133628449",
+        "type": "in",
+        "category": "Base Inicial",
+        "description": "Apertura de turno (Base: $ 0)",
+        "amount": 0,
+        "time": "07:13 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795120761526",
+        "type": "out",
+        "category": "Arqueo de Cierre",
+        "description": "Cierre de turno: Contado $ 25.000 (Cuadre exacto)",
+        "amount": 0,
+        "time": "03:39 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795067364909",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 5",
+        "amount": 18000,
+        "time": "12:49 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795066126678",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 10000,
+        "time": "12:28 a. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795060979883",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 12000,
+        "time": "11:02 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795060976402",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2",
+        "amount": 15000,
+        "time": "11:02 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795060963061",
+        "type": "out",
+        "category": "Otros Gastos",
+        "description": "equivocacion de mesa",
+        "amount": -15000,
+        "time": "11:02 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795060937120",
+        "type": "sale",
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 3",
+        "amount": 15000,
+        "time": "11:02 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795055577742",
+        "type": "sale",
+        "category": "Venta Electrónica",
+        "description": "Pago Nequi / Daviplata Mesa 2",
+        "amount": 18000,
+        "time": "09:32 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795048305125",
+        "type": "in",
+        "category": "Base Inicial",
+        "description": "Apertura de turno (Base: $ 0)",
+        "amount": 0,
+        "time": "07:31 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1795048287826",
+        "type": "out",
+        "category": "Arqueo de Cierre",
+        "description": "Cierre de turno: Contado $ 160.000 (Cuadre exacto)",
+        "amount": 0,
+        "time": "07:31 p. m.",
+        "user": "Administrador"
+      },
+      {
+        "id": "mov-1794084520766",
+        "time": "03:48 p. m.",
+        "type": "sale",
+        "user": "Administrador",
+        "amount": 10000,
+        "category": "Venta",
+        "description": "Pago en efectivo Mesa 2"
+      },
+      {
+        "id": "mov-1794080788061",
+        "time": "02:46 p. m.",
+        "type": "in",
+        "user": "Administrador",
+        "amount": 150000,
+        "category": "Base Inicial",
+        "description": "Apertura de turno (Base: $ 150.000)"
+      }
+    ],
+    "purchases": [],
+    "suppliers": [],
+    "closedSales": [
+      {
+        "id": "FAC-703841",
+        "tableId": 8,
+        "tableName": "Mesa 8",
+        "customerName": "Elias",
+        "closedAt": "29/11/2026 03:58 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795942703041",
+            "method": "Nequi / Daviplata",
+            "amount": 27000,
+            "timestamp": "03:58 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 27000,
+        "tip": 0,
+        "total": 27000
+      },
+      {
+        "id": "FAC-560683",
+        "tableId": 4,
+        "tableName": "Mesa 4",
+        "customerName": "Nicolai",
+        "closedAt": "29/11/2026 03:56 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 4,
+            "unitPrice": 10000,
+            "subtotal": 40000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 3,
+            "unitPrice": 1500,
+            "subtotal": 4500
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          },
+          {
+            "productId": "prod-1795912726663",
+            "name": "Agua Botella",
+            "quantity": 1,
+            "unitPrice": 3000,
+            "subtotal": 3000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795942560040",
+            "method": "Nequi / Daviplata",
+            "amount": 93500,
+            "timestamp": "03:56 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 93500,
+        "tip": 0,
+        "total": 93500
+      },
+      {
+        "id": "FAC-386881",
+        "tableId": 7,
+        "tableName": "Mesa 7",
+        "customerName": "Moto",
+        "closedAt": "29/11/2026 03:53 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 7,
+            "unitPrice": 9000,
+            "subtotal": 63000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 3,
+            "unitPrice": 1500,
+            "subtotal": 4500
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 4,
+            "unitPrice": 9000,
+            "subtotal": 36000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795942385832",
+            "method": "Efectivo",
+            "amount": 103500,
+            "timestamp": "03:53 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 103500,
+        "tip": 0,
+        "total": 103500
+      },
+      {
+        "id": "FAC-225143",
+        "tableId": 6,
+        "tableName": "Mesa 6",
+        "customerName": "Nata",
+        "closedAt": "29/11/2026 03:33 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 2,
+            "unitPrice": 1500,
+            "subtotal": 3000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 4,
+            "unitPrice": 9000,
+            "subtotal": 36000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795940694807",
+            "method": "Efectivo",
+            "amount": 20000,
+            "timestamp": "03:24 a. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795941224522",
+            "method": "Efectivo",
+            "amount": 28000,
+            "timestamp": "03:33 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 48000,
+        "tip": 0,
+        "total": 48000
+      },
+      {
+        "id": "FAC-210016",
+        "tableId": 16,
+        "tableName": "Mesa 15",
+        "customerName": "Alejandro Vocalista",
+        "closedAt": "29/11/2026 03:33 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912726663",
+            "name": "Agua Botella",
+            "quantity": 2,
+            "unitPrice": 3000,
+            "subtotal": 6000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795941209408",
+            "method": "Nequi / Daviplata",
+            "amount": 33000,
+            "timestamp": "03:33 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 33000,
+        "tip": 0,
+        "total": 33000
+      },
+      {
+        "id": "FAC-151017",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "closedAt": "29/11/2026 03:32 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795941149705",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "03:32 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-226095",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "David Castro",
+        "closedAt": "29/11/2026 03:17 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 4,
+            "unitPrice": 1500,
+            "subtotal": 6000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795940225235",
+            "method": "Nequi / Daviplata",
+            "amount": 42000,
+            "timestamp": "03:17 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 42000,
+        "tip": 0,
+        "total": 42000
+      },
+      {
+        "id": "FAC-221224",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "customerName": "Peñuela",
+        "closedAt": "29/11/2026 03:00 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795939220737",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "03:00 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-142532",
+        "tableId": 12,
+        "tableName": "Mesa 11",
+        "customerName": "Myleidi",
+        "closedAt": "29/11/2026 02:59 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 4,
+            "unitPrice": 10000,
+            "subtotal": 40000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 4,
+            "unitPrice": 5000,
+            "subtotal": 20000
+          },
+          {
+            "productId": "prod-1795912726663",
+            "name": "Agua Botella",
+            "quantity": 4,
+            "unitPrice": 3000,
+            "subtotal": 12000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 4,
+            "unitPrice": 9000,
+            "subtotal": 36000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795937956936",
+            "method": "Nequi / Daviplata",
+            "amount": 40000,
+            "timestamp": "02:39 a. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795939141346",
+            "method": "Nequi / Daviplata",
+            "amount": 68000,
+            "timestamp": "02:59 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 108000,
+        "tip": 0,
+        "total": 108000
+      },
+      {
+        "id": "FAC-849194",
+        "tableId": 13,
+        "tableName": "Mesa 12",
+        "closedAt": "29/11/2026 01:47 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795934848518",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "01:47 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-481530",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "George",
+        "closedAt": "29/11/2026 01:41 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795934480666",
+            "method": "Efectivo",
+            "amount": 27000,
+            "timestamp": "01:41 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 27000,
+        "tip": 0,
+        "total": 27000
+      },
+      {
+        "id": "FAC-959427",
+        "tableId": 6,
+        "tableName": "Mesa 6",
+        "customerName": "Jimmy",
+        "closedAt": "29/11/2026 12:59 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795931958941",
+            "method": "Efectivo",
+            "amount": 9000,
+            "timestamp": "12:59 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 9000,
+        "tip": 0,
+        "total": 9000
+      },
+      {
+        "id": "FAC-443887",
+        "tableId": 13,
+        "tableName": "Mesa 12",
+        "customerName": "mona",
+        "closedAt": "29/11/2026 12:34 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 3,
+            "unitPrice": 10000,
+            "subtotal": 30000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 5,
+            "unitPrice": 5000,
+            "subtotal": 25000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795930442830",
+            "method": "Nequi / Daviplata",
+            "amount": 55000,
+            "timestamp": "12:34 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 55000,
+        "tip": 0,
+        "total": 55000
+      },
+      {
+        "id": "FAC-364174",
+        "tableId": 11,
+        "tableName": "Mesa 17",
+        "closedAt": "29/11/2026 12:32 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795930363280",
+            "method": "Nequi / Daviplata",
+            "amount": 9000,
+            "timestamp": "12:32 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 9000,
+        "tip": 0,
+        "total": 9000
+      },
+      {
+        "id": "FAC-033983",
+        "tableId": 11,
+        "tableName": "Mesa 17",
+        "closedAt": "29/11/2026 12:27 a. m.",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "subtotal": 0,
+        "tip": 0,
+        "total": 0
+      },
+      {
+        "id": "FAC-016847",
+        "tableId": 11,
+        "tableName": "Mesa 17",
+        "customerName": "2 nenas",
+        "closedAt": "29/11/2026 12:26 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912726663",
+            "name": "Agua Botella",
+            "quantity": 2,
+            "unitPrice": 3000,
+            "subtotal": 6000
+          },
+          {
+            "productId": "prod-1795657568076",
+            "name": "Soda Hatsu",
+            "quantity": 1,
+            "unitPrice": 6000,
+            "subtotal": 6000
+          },
+          {
+            "productId": "prod-1795912796517",
+            "name": "Papas limon",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795930016194",
+            "method": "Nequi / Daviplata",
+            "amount": 31000,
+            "timestamp": "12:26 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 31000,
+        "tip": 0,
+        "total": 31000
+      },
+      {
+        "id": "FAC-885350",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "alexander Flaco",
+        "closedAt": "29/11/2026 12:24 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912672755",
+            "name": "Club Colombia Lata Dorada",
+            "quantity": 1,
+            "unitPrice": 6000,
+            "subtotal": 6000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795929884609",
+            "method": "Efectivo",
+            "amount": 6000,
+            "timestamp": "12:24 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 6000,
+        "tip": 0,
+        "total": 6000
+      },
+      {
+        "id": "FAC-336122",
+        "tableId": 7,
+        "tableName": "Mesa 7",
+        "customerName": "Doralba",
+        "closedAt": "29/11/2026 12:15 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912628997",
+            "name": "Stella Artois Personal",
+            "quantity": 2,
+            "unitPrice": 7000,
+            "subtotal": 14000
+          },
+          {
+            "productId": "prod-1795912586598",
+            "name": "Lata Michelob",
+            "quantity": 2,
+            "unitPrice": 4500,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795929335454",
+            "method": "Efectivo",
+            "amount": 60000,
+            "timestamp": "12:15 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 60000,
+        "tip": 0,
+        "total": 60000
+      },
+      {
+        "id": "FAC-172301",
+        "tableId": 14,
+        "tableName": "banda",
+        "closedAt": "29/11/2026 12:12 a. m.",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "subtotal": 0,
+        "tip": 0,
+        "total": 0
+      },
+      {
+        "id": "FAC-168741",
+        "tableId": 14,
+        "tableName": "banda",
+        "customerName": "Vocalista mujer",
+        "closedAt": "29/11/2026 12:12 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912672755",
+            "name": "Club Colombia Lata Dorada",
+            "quantity": 2,
+            "unitPrice": 6000,
+            "subtotal": 12000
+          },
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 3,
+            "unitPrice": 10000,
+            "subtotal": 30000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 1,
+            "unitPrice": 1500,
+            "subtotal": 1500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795929167833",
+            "method": "Efectivo",
+            "amount": 43500,
+            "timestamp": "12:12 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 43500,
+        "tip": 0,
+        "total": 43500
+      },
+      {
+        "id": "FAC-054297",
+        "tableId": 9,
+        "tableName": "Mesa 9",
+        "closedAt": "29/11/2026 12:10 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 1,
+            "unitPrice": 10000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795929053847",
+            "method": "Efectivo",
+            "amount": 10000,
+            "timestamp": "12:10 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 10000,
+        "tip": 0,
+        "total": 10000
+      },
+      {
+        "id": "FAC-912479",
+        "tableId": 10,
+        "tableName": "Mesa 10",
+        "customerName": "Andy",
+        "closedAt": "29/11/2026 12:08 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795657568076",
+            "name": "Soda Hatsu",
+            "quantity": 2,
+            "unitPrice": 6000,
+            "subtotal": 12000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 4,
+            "unitPrice": 5000,
+            "subtotal": 20000
+          },
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 1,
+            "unitPrice": 10000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795928911598",
+            "method": "Efectivo",
+            "amount": 42000,
+            "timestamp": "12:08 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 42000,
+        "tip": 0,
+        "total": 42000
+      },
+      {
+        "id": "FAC-683415",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "gringo",
+        "closedAt": "29/11/2026 12:04 a. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 7,
+            "unitPrice": 9000,
+            "subtotal": 63000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          },
+          {
+            "productId": "prod-1795912774786",
+            "name": "Doritos",
+            "quantity": 1,
+            "unitPrice": 10000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795928682218",
+            "method": "Efectivo",
+            "amount": 83000,
+            "timestamp": "12:04 a. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 83000,
+        "tip": 0,
+        "total": 83000
+      },
+      {
+        "id": "FAC-228750",
+        "tableId": 8,
+        "tableName": "Mesa 8",
+        "customerName": "Frank",
+        "closedAt": "28/11/2026 11:57 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 1,
+            "unitPrice": 5000,
+            "subtotal": 5000
+          },
+          {
+            "productId": "prod-1795912672755",
+            "name": "Club Colombia Lata Dorada",
+            "quantity": 2,
+            "unitPrice": 6000,
+            "subtotal": 12000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 1,
+            "unitPrice": 1500,
+            "subtotal": 1500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795928228047",
+            "method": "Efectivo",
+            "amount": 18500,
+            "timestamp": "11:57 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 18500,
+        "tip": 0,
+        "total": 18500
+      },
+      {
+        "id": "FAC-138879",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "closedAt": "28/11/2026 11:38 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912586598",
+            "name": "Lata Michelob",
+            "quantity": 1,
+            "unitPrice": 4500,
+            "subtotal": 4500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795927137780",
+            "method": "Efectivo",
+            "amount": 4500,
+            "timestamp": "11:38 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 4500,
+        "tip": 0,
+        "total": 4500
+      },
+      {
+        "id": "FAC-785582",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "customerName": "Gabriel",
+        "closedAt": "28/11/2026 11:33 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 8,
+            "unitPrice": 10000,
+            "subtotal": 80000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795926784855",
+            "method": "Efectivo",
+            "amount": 90000,
+            "timestamp": "11:33 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 90000,
+        "tip": 0,
+        "total": 90000
+      },
+      {
+        "id": "FAC-186383",
+        "tableId": 6,
+        "tableName": "Mesa 6",
+        "customerName": "oscar",
+        "closedAt": "28/11/2026 11:23 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912586598",
+            "name": "Lata Michelob",
+            "quantity": 3,
+            "unitPrice": 4500,
+            "subtotal": 13500
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 2,
+            "unitPrice": 5000,
+            "subtotal": 10000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 3,
+            "unitPrice": 1500,
+            "subtotal": 4500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795926185721",
+            "method": "Nequi / Daviplata",
+            "amount": 28000,
+            "timestamp": "11:23 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 28000,
+        "tip": 0,
+        "total": 28000
+      },
+      {
+        "id": "FAC-166319",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "señor camisa verde",
+        "closedAt": "28/11/2026 11:22 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795912672755",
+            "name": "Club Colombia Lata Dorada",
+            "quantity": 3,
+            "unitPrice": 6000,
+            "subtotal": 18000
+          },
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 1,
+            "unitPrice": 5000,
+            "subtotal": 5000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795926165623",
+            "method": "Nequi / Daviplata",
+            "amount": 23000,
+            "timestamp": "11:22 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 23000,
+        "tip": 0,
+        "total": 23000
+      },
+      {
+        "id": "FAC-222607",
+        "tableId": 17,
+        "tableName": "Mesa 16",
+        "closedAt": "28/11/2026 10:50 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795924220742",
+            "method": "Efectivo",
+            "amount": 9000,
+            "timestamp": "10:50 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 9000,
+        "tip": 0,
+        "total": 9000
+      },
+      {
+        "id": "FAC-088687",
+        "tableId": 17,
+        "tableName": "Mesa 16",
+        "closedAt": "28/11/2026 10:48 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795924087791",
+            "method": "Efectivo",
+            "amount": 9000,
+            "timestamp": "10:48 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 9000,
+        "tip": 0,
+        "total": 9000
+      },
+      {
+        "id": "FAC-986865",
+        "tableId": 7,
+        "tableName": "Mesa 7",
+        "closedAt": "28/11/2026 09:23 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795913260868",
+            "name": "COVER",
+            "quantity": 1,
+            "unitPrice": 5000,
+            "subtotal": 5000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795918986200",
+            "method": "Efectivo",
+            "amount": 5000,
+            "timestamp": "09:23 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 5000,
+        "tip": 0,
+        "total": 5000
+      },
+      {
+        "id": "FAC-646682",
+        "tableId": 9,
+        "tableName": "Mesa 8",
+        "closedAt": "28/11/2026 08:44 p. m.",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [],
+        "subtotal": 0,
+        "tip": 0,
+        "total": 0
+      },
+      {
+        "id": "FAC-589363",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "closedAt": "28/11/2026 08:09 p. m.",
+        "operator": "Jesus Arias",
+        "items": [],
+        "payments": [
+          {
+            "id": "pay-1795913480498",
+            "method": "Efectivo",
+            "amount": 10000,
+            "timestamp": "07:51 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 0,
+        "tip": 0,
+        "total": 0
+      },
+      {
+        "id": "FAC-474329",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "felipe",
+        "closedAt": "28/11/2026 07:34 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 1,
+            "unitPrice": 10000,
+            "subtotal": 10000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795912473612",
+            "method": "Efectivo",
+            "amount": 28000,
+            "timestamp": "07:34 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 28000,
+        "tip": 0,
+        "total": 28000
+      },
+      {
+        "id": "FAC-321769",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "profe",
+        "closedAt": "28/11/2026 07:32 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750 (Desc.)",
+            "quantity": 6,
+            "unitPrice": 7500,
+            "subtotal": 45000
+          },
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 6,
+            "unitPrice": 9000,
+            "subtotal": 54000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795660562809",
+            "method": "Nequi / Daviplata",
+            "amount": 20000,
+            "timestamp": "09:36 p. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795666309363",
+            "method": "Nequi / Daviplata",
+            "amount": 27000,
+            "timestamp": "11:11 p. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795743167816",
+            "method": "Efectivo",
+            "amount": 37000,
+            "timestamp": "08:32 p. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795912320588",
+            "method": "Efectivo",
+            "amount": 15000,
+            "timestamp": "07:32 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 99000,
+        "tip": 0,
+        "total": 99000
+      },
+      {
+        "id": "FAC-974436",
+        "tableId": 4,
+        "tableName": "Mesa 4",
+        "customerName": "jesus",
+        "closedAt": "28/11/2026 07:26 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795911971291",
+            "method": "Efectivo",
+            "amount": 27000,
+            "timestamp": "07:26 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 27000,
+        "tip": 0,
+        "total": 27000
+      },
+      {
+        "id": "FAC-956825",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "customerName": "JuanFEr",
+        "closedAt": "28/11/2026 07:25 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 8,
+            "unitPrice": 9000,
+            "subtotal": 72000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795762037243",
+            "method": "Efectivo",
+            "amount": 36000,
+            "timestamp": "01:47 a. m.",
+            "operator": "Jesus Arias"
+          },
+          {
+            "id": "pay-1795911955600",
+            "method": "Efectivo",
+            "amount": 36000,
+            "timestamp": "07:25 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 72000,
+        "tip": 0,
+        "total": 72000
+      },
+      {
+        "id": "FAC-457785",
+        "tableId": 4,
+        "tableName": "Mesa 4",
+        "closedAt": "26/11/2026 11:40 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795754456952",
+            "method": "Nequi / Daviplata",
+            "amount": 9000,
+            "timestamp": "11:40 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 9000,
+        "tip": 0,
+        "total": 9000
+      },
+      {
+        "id": "FAC-451421",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "frank",
+        "closedAt": "26/11/2026 11:40 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795754450357",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "11:40 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-874324",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "closedAt": "26/11/2026 08:11 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1795054141245",
+            "name": "CERVEZA AGUILA LATA",
+            "quantity": 1,
+            "unitPrice": 4500,
+            "subtotal": 4500
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 1,
+            "unitPrice": 1500,
+            "subtotal": 1500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795741873466",
+            "method": "Efectivo",
+            "amount": 6000,
+            "timestamp": "08:11 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 6000,
+        "tip": 0,
+        "total": 6000
+      },
+      {
+        "id": "FAC-380855",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "Yurgen",
+        "closedAt": "25/11/2026 11:13 p. m.",
+        "operator": "Jesus Arias",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750 (Desc.)",
+            "quantity": 3,
+            "unitPrice": 7500,
+            "subtotal": 22500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795666296472",
+            "method": "Nequi / Daviplata",
+            "amount": 27000,
+            "timestamp": "11:11 p. m.",
+            "operator": "Jesus Arias"
+          }
+        ],
+        "subtotal": 22500,
+        "tip": 0,
+        "total": 22500
+      },
+      {
+        "id": "FAC-712566",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "closedAt": "20/11/2026 02:11 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 2,
+            "unitPrice": 1500,
+            "subtotal": 3000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795158712054",
+            "method": "Efectivo",
+            "amount": 3000,
+            "timestamp": "02:11 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 3000,
+        "tip": 0,
+        "total": 3000
+      },
+      {
+        "id": "FAC-660159",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "Luis fer",
+        "closedAt": "20/11/2026 02:11 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 5,
+            "unitPrice": 9000,
+            "subtotal": 45000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795158621261",
+            "method": "Nequi / Daviplata",
+            "amount": 45000,
+            "timestamp": "02:10 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 45000,
+        "tip": 0,
+        "total": 45000
+      },
+      {
+        "id": "FAC-689887",
+        "tableId": 6,
+        "tableName": "Mesa 6",
+        "closedAt": "20/11/2026 01:54 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 9,
+            "unitPrice": 9000,
+            "subtotal": 81000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 8,
+            "unitPrice": 1500,
+            "subtotal": 12000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795157689008",
+            "method": "Nequi / Daviplata",
+            "amount": 93000,
+            "timestamp": "01:54 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 93000,
+        "tip": 0,
+        "total": 93000
+      },
+      {
+        "id": "FAC-482631",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "customerName": "Jairo",
+        "closedAt": "20/11/2026 01:01 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          },
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795154481486",
+            "method": "Efectivo",
+            "amount": 27000,
+            "timestamp": "01:01 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 27000,
+        "tip": 0,
+        "total": 27000
+      },
+      {
+        "id": "FAC-463030",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "customerName": "Profe",
+        "closedAt": "20/11/2026 12:11 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750 (Desc.)",
+            "quantity": 4,
+            "unitPrice": 7500,
+            "subtotal": 30000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795145810871",
+            "method": "Efectivo",
+            "amount": 30000,
+            "timestamp": "10:36 p. m.",
+            "operator": "Administrador"
+          },
+          {
+            "id": "pay-1795151462064",
+            "method": "Nequi / Daviplata",
+            "amount": 9000,
+            "timestamp": "12:11 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 39000,
+        "tip": 0,
+        "total": 39000
+      },
+      {
+        "id": "FAC-213559",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "david",
+        "closedAt": "19/11/2026 11:33 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 7,
+            "unitPrice": 10000,
+            "subtotal": 70000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 15,
+            "unitPrice": 1500,
+            "subtotal": 22500
+          },
+          {
+            "productId": "prod-1795048437588",
+            "name": "AGUILA LIGHT",
+            "quantity": 4,
+            "unitPrice": 9000,
+            "subtotal": 36000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795149212703",
+            "method": "Nequi / Daviplata",
+            "amount": 146500,
+            "timestamp": "11:33 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 146500,
+        "tip": 0,
+        "total": 146500
+      },
+      {
+        "id": "FAC-077094",
+        "tableId": 3,
+        "tableName": "Mesa 3",
+        "closedAt": "19/11/2026 11:31 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 4,
+            "unitPrice": 10000,
+            "subtotal": 40000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795149076368",
+            "method": "Efectivo",
+            "amount": 40000,
+            "timestamp": "11:31 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 40000,
+        "tip": 0,
+        "total": 40000
+      },
+      {
+        "id": "FAC-397417",
+        "tableId": 6,
+        "tableName": "Mesa 6",
+        "customerName": "Luis",
+        "closedAt": "19/11/2026 09:56 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750 (Desc.)",
+            "quantity": 3,
+            "unitPrice": 7500,
+            "subtotal": 22500
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795143396240",
+            "method": "Efectivo",
+            "amount": 22500,
+            "timestamp": "09:56 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 22500,
+        "tip": 0,
+        "total": 22500
+      },
+      {
+        "id": "FAC-692735",
+        "tableId": 4,
+        "tableName": "Mesa 4",
+        "closedAt": "19/11/2026 07:14 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 6,
+            "unitPrice": 9000,
+            "subtotal": 54000
+          },
+          {
+            "productId": "prod-1795048516365",
+            "name": "CIGARROS",
+            "quantity": 10,
+            "unitPrice": 1500,
+            "subtotal": 15000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795133691809",
+            "method": "Nequi / Daviplata",
+            "amount": 69000,
+            "timestamp": "07:14 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 69000,
+        "tip": 0,
+        "total": 69000
+      },
+      {
+        "id": "FAC-365861",
+        "tableId": 5,
+        "tableName": "Mesa 5",
+        "closedAt": "19/11/2026 12:49 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1794084434457",
+            "name": "POKER 750",
+            "quantity": 2,
+            "unitPrice": 9000,
+            "subtotal": 18000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795067364909",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "12:49 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-127855",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "closedAt": "19/11/2026 12:28 a. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048471646",
+            "name": "CLUB COLOMBIA",
+            "quantity": 1,
+            "unitPrice": 10000,
+            "subtotal": 10000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795066126678",
+            "method": "Efectivo",
+            "amount": 10000,
+            "timestamp": "12:28 a. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 10000,
+        "tip": 0,
+        "total": 10000
+      },
+      {
+        "id": "FAC-981768",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "customerName": "Jairo",
+        "closedAt": "18/11/2026 11:03 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 3,
+            "unitPrice": 9000,
+            "subtotal": 27000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795060976402",
+            "method": "Efectivo",
+            "amount": 15000,
+            "timestamp": "11:02 p. m.",
+            "operator": "Administrador"
+          },
+          {
+            "id": "pay-1795060979883",
+            "method": "Nequi / Daviplata",
+            "amount": 12000,
+            "timestamp": "11:02 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 27000,
+        "tip": 0,
+        "total": 27000
+      },
+      {
+        "id": "FAC-579104",
+        "tableId": 2,
+        "tableName": "Mesa 2",
+        "closedAt": "18/11/2026 09:32 p. m.",
+        "operator": "Administrador",
+        "items": [
+          {
+            "productId": "prod-1795054141245",
+            "name": "CERVEZA AGUILA LATA",
+            "quantity": 2,
+            "unitPrice": 4500,
+            "subtotal": 9000
+          },
+          {
+            "productId": "prod-1795048415616",
+            "name": "AGUILA ORIGINAL 750",
+            "quantity": 1,
+            "unitPrice": 9000,
+            "subtotal": 9000
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-1795055577742",
+            "method": "Nequi / Daviplata",
+            "amount": 18000,
+            "timestamp": "09:32 p. m.",
+            "operator": "Administrador"
+          }
+        ],
+        "subtotal": 18000,
+        "tip": 0,
+        "total": 18000
+      },
+      {
+        "id": "FAC-521642",
+        "tip": 0,
+        "items": [
+          {
+            "name": "POKER 750",
+            "quantity": 1,
+            "subtotal": 10000,
+            "productId": "prod-1794084434457",
+            "unitPrice": 10000
+          }
+        ],
+        "total": 10000,
+        "tableId": 2,
+        "closedAt": "7/11/2026 03:48 p. m.",
+        "operator": "Administrador",
+        "payments": [
+          {
+            "id": "pay-1794084520766",
+            "amount": 10000,
+            "method": "Efectivo",
+            "operator": "Administrador",
+            "timestamp": "03:48 p. m."
+          }
+        ],
+        "subtotal": 10000,
+        "tableName": "Mesa 2"
+      },
+      {
+        "id": "FAC-515332",
+        "tip": 0,
+        "items": [],
+        "total": 0,
+        "tableId": 3,
+        "closedAt": "7/11/2026 03:48 p. m.",
+        "operator": "Administrador",
+        "payments": [],
+        "subtotal": 0,
+        "tableName": "Mesa 3"
+      }
+    ],
+    "operatorName": "Jesus Arias",
+    "activeTableId": 7,
+    "inventoryMovements": [
+      {
+        "id": "inv-1794086319466-prod-1794084434457",
+        "time": "Hoy, 04:18 p. m.",
+        "type": "transfer",
+        "user": "Administrador",
+        "reason": "Reabastecimiento de Nevera: 18 uds transferidas de Bodega a Nevera",
+        "quantity": 18,
+        "productId": "prod-1794084434457",
+        "productName": "POKER 750",
+        "resultingStock": 41,
+        "resultingBodega": 0,
+        "resultingNevera": 41
+      },
+      {
+        "id": "inv-1794086311563-prod-1794084434457",
+        "time": "Hoy, 04:18 p. m.",
+        "type": "transfer",
+        "user": "Administrador",
+        "reason": "Reabastecimiento de Nevera: 12 uds transferidas de Bodega a Nevera",
+        "quantity": 12,
+        "productId": "prod-1794084434457",
+        "productName": "POKER 750",
+        "resultingStock": 41,
+        "resultingBodega": 18,
+        "resultingNevera": 23
+      },
+      {
+        "id": "inv-1794086305448-prod-1794084434457",
+        "time": "Hoy, 04:18 p. m.",
+        "type": "adjustment",
+        "user": "Administrador",
+        "reason": "Ajuste rápido en Bodega (Reserva): +30 uds",
+        "quantity": 30,
+        "productId": "prod-1794084434457",
+        "productName": "POKER 750",
+        "resultingStock": 41,
+        "resultingBodega": 30,
+        "resultingNevera": 11
+      },
+      {
+        "id": "inv-1794084541651-prod-1794084434457",
+        "time": "Hoy, 03:49 p. m.",
+        "type": "transfer",
+        "user": "Administrador",
+        "reason": "Reabastecimiento de Nevera: 6 uds transferidas de Bodega a Nevera",
+        "quantity": 6,
+        "productId": "prod-1794084434457",
+        "productName": "POKER 750",
+        "resultingStock": 11,
+        "resultingBodega": 0,
+        "resultingNevera": 11
+      }
+    ],
+    "categories": [
+      {
+        "id": "Cervezas",
+        "name": "Cervezas",
+        "icon": "🍺",
+        "isDefault": true
+      },
+      {
+        "id": "Licores",
+        "name": "Licores",
+        "icon": "🥃",
+        "isDefault": true
+      },
+      {
+        "id": "Cócteles",
+        "name": "Cócteles",
+        "icon": "🍸",
+        "isDefault": true
+      },
+      {
+        "id": "Snacks",
+        "name": "Snacks",
+        "icon": "🍔",
+        "isDefault": true
+      },
+      {
+        "id": "Sin Alcohol",
+        "name": "Sin Alcohol",
+        "icon": "🥤",
+        "isDefault": true
+      }
+    ],
+    "updatedAt": "2026-11-29T09:26:51.020Z"
+  },
+  "deletedAccounts": []
+}

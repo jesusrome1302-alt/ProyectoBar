@@ -134,36 +134,36 @@ export async function parseNtfyEventSnapshot(
   return null
 }
 
-// Subir el snapshot COMPLETO del bar (Productos, Mesas, Comandas, Caja, Kardex, Usuarios, Descuentos, Configuración y Foto) al Cloud Relay siempre activo
+// Subir el snapshot COMPLETO del bar al Cloud Relay siempre activo
+// NOTA: Subimos al tópico maestro + 1 tópico de cuenta (máximo 2 peticiones en vez de 4) para no agotar la cuota diaria de ntfy.sh (HTTP 429)
 export async function pushCloudRelaySnapshot(
   snapshot: FullBarCloudSnapshot
 ): Promise<boolean> {
   try {
     const body = JSON.stringify(snapshot)
-    const topics = getRelayTopicsForUser(
+    const allTopics = getRelayTopicsForUser(
       snapshot.ownerUser,
       snapshot.barData?.settings?.barName || snapshot.ownerUser?.barName
     )
+    const targetTopics = allTopics.slice(0, 2)
 
     let anyOk = false
-    await Promise.all(
-      topics.map(async (topic) => {
-        try {
-          const res = await fetch(`https://ntfy.sh/${topic}`, {
-            method: 'PUT',
-            headers: {
-              Filename: 'bar_full_snapshot.json',
-            },
-            body,
-          })
-          if (res.ok) {
-            anyOk = true
-          }
-        } catch {
-          // Ignorar error individual de tópico
+    for (const topic of targetTopics) {
+      try {
+        const res = await fetch(`https://ntfy.sh/${topic}`, {
+          method: 'PUT',
+          headers: {
+            Filename: 'bar_full_snapshot.json',
+          },
+          body,
+        })
+        if (res.ok) {
+          anyOk = true
         }
-      })
-    )
+      } catch {
+        // Ignorar error individual de tópico
+      }
+    }
     return anyOk
   } catch (err) {
     console.warn('Error en pushCloudRelaySnapshot:', err)

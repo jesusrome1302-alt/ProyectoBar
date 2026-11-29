@@ -1,13 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 
-const TOPICS = [
-  'rockbar_proyectobar_master_v3',
-  'rockbar_v3_bar_yisus_bar',
-  'rockbar_v3_eml_jesusrome1302_gmail_com',
-  'rockbar_v3_usr_jesus_arias',
-  'rockbar_v3_vault_backups',
-]
+const PRIMARY_TOPIC = 'rockbar_proyectobar_master_v3'
 
 async function runPreChangeBackup() {
   console.log('🛡️ [Pre-Change Backup] Ejecutando copia de seguridad de todas las cuentas registradas...')
@@ -28,13 +22,17 @@ async function runPreChangeBackup() {
     }
   }
 
-  // 2. Consultar todos los tópicos en una sola llamada combinada para respaldar todas las cuentas en la nube
+  // 2. Consultar únicamente los últimos 5 eventos del tópico maestro con timeout de 4s
   try {
-    const combined = TOPICS.join(',')
-    const res = await fetch(`https://ntfy.sh/${combined}/json?poll=1&since=all`)
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 4000)
+    const res = await fetch(`https://ntfy.sh/${PRIMARY_TOPIC}/json?poll=1&since=all`, {
+      signal: controller.signal,
+    })
+    clearTimeout(timer)
     if (res.ok) {
       const text = await res.text()
-      const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
+      const lines = text.split('\n').map((l) => l.trim()).filter(Boolean).slice(-5)
       for (const line of lines) {
         try {
           const evt = JSON.parse(line)
@@ -70,17 +68,13 @@ async function runPreChangeBackup() {
     console.warn('⚠️ [Pre-Change Backup] Aviso consultando Cloud Relay (se conserva respaldo local):', err.message)
   }
 
-  const timestamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19)
-  const outFile = path.join(backupDir, `backup-accounts-${timestamp}.json`)
   const latestFile = path.join(backupDir, 'latest-all-accounts-backup.json')
-
   const payload = {
     backupCreatedAt: new Date().toISOString(),
     accountsCount: Object.keys(snapshotsByAccount).length,
     accounts: snapshotsByAccount,
   }
 
-  fs.writeFileSync(outFile, JSON.stringify(payload, null, 2), 'utf8')
   fs.writeFileSync(latestFile, JSON.stringify(payload, null, 2), 'utf8')
   console.log(`✅ [Pre-Change Backup] Respaldo completado (${payload.accountsCount} cuenta(s)) en: ${latestFile}`)
 }

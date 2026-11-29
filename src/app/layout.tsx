@@ -6,9 +6,9 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import Sidebar from '@/components/Sidebar'
 import MobileNav from '@/components/MobileNav'
-import { UserCheck, LogOut, Camera, Cloud, RefreshCw, CheckCircle2, ShieldCheck } from 'lucide-react'
+import { UserCheck, LogOut, Camera, Cloud, RefreshCw, CheckCircle2, ShieldCheck, RotateCcw } from 'lucide-react'
 import { useAuthStore, logout } from '@/lib/authStore'
-import { useBarStore, smartSyncWithCloud, applyCloudBarDataLocally, applyFullCloudSnapshotLocally, exportAllRegisteredAccountsBackup, BarData } from '@/lib/barState'
+import { useBarStore, smartSyncWithCloud, applyCloudBarDataLocally, applyFullCloudSnapshotLocally, exportAllRegisteredAccountsBackup, restoreRichestLocalBackup, BarData } from '@/lib/barState'
 import { supabase, isValidUuid, CLOUD_RELAY_MASTER_TOPIC, parseNtfyEventSnapshot, calculateBarDataRichness } from '@/lib/supabaseClient'
 import LoginPage from './login/page'
 import PhotoUploadModal from '@/components/PhotoUploadModal'
@@ -131,10 +131,11 @@ export default function RootLayout({
               const incomingHasPlaceholders = (incomingSnap.barData.products || []).some((p) =>
                 String(p.id || '').startsWith('yisus-prod-')
               )
-              // Protección crítica: nunca permitir que un evento SSE con 0 productos o 0 ventas borre un estado local con ventas/productos reales
+              // Protección crítica: nunca permitir que un evento SSE con menos ventas o menos productos borre un estado local más completo
               if (
                 (localProdCount > 0 && incomingProdCount === 0) ||
-                (localSalesCount > 0 && incomingSalesCount === 0) ||
+                (localSalesCount > 0 && incomingSalesCount < localSalesCount) ||
+                (localSalesCount >= incomingSalesCount && localProdCount > incomingProdCount) ||
                 (localSalesCount > 0 && incomingHasPlaceholders)
               ) {
                 return
@@ -323,6 +324,29 @@ export default function RootLayout({
                           🔽 Traer TODO de la Nube a este PC
                           <span className="block text-[10px] text-zinc-300 font-normal mt-0.5">
                             Haz clic aquí en tu <strong>PC de Mesa</strong> para recibir todo tu bar completo al instante
+                          </span>
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            const res = await restoreRichestLocalBackup()
+                            if (res.restored) {
+                              setCloudBanner(`⏪ ¡Datos recuperados con éxito! (${res.salesCount} ventas cerradas y ${res.productsCount} productos restaurados en este PC y en la Nube)`)
+                            } else {
+                              setCloudBanner('No se encontró un punto de restauración local adicional.')
+                            }
+                            setTimeout(() => setCloudBanner(''), 6000)
+                            setShowCloudMenu(false)
+                          }}
+                          className="w-full text-left px-3 py-2.5 rounded-xl bg-purple-500/15 hover:bg-purple-500/25 border border-purple-500/30 text-purple-300 text-xs font-bold transition-colors cursor-pointer"
+                        >
+                          <span className="flex items-center space-x-1.5">
+                            <RotateCcw className="w-3.5 h-3.5 text-purple-400 shrink-0" />
+                            <span>⏪ Recuperar Datos Recientes de este PC</span>
+                          </span>
+                          <span className="block text-[10px] text-zinc-300 font-normal mt-0.5">
+                            Restaura al instante el Auto-Backup más completo guardado en este computador antes de cualquier sincronización
                           </span>
                         </button>
 
