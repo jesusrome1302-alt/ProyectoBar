@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-29T09:26:51.020Z",
+  "updatedAt": "2026-11-29T09:51:05.185Z",
   "richnessScore": 40958,
   "businessId": "2151228e-d35e-470a-930f-59ca9b79f8bd",
   "ownerUser": {
@@ -40,7 +40,7 @@
       "expenses": 43000,
       "expectedCash": 578000,
       "status": "open",
-      "openedAt": "07:26 p. m.",
+      "openedAt": "28/11/2026 07:26 p. m.",
       "currentSessionId": "ses-1795911992968"
     },
     "tables": [
@@ -506,8 +506,8 @@
     "sessions": [
       {
         "id": "ses-1795738094588",
-        "openedAt": "Hoy, 07:08 p. m.",
-        "closedAt": "Hoy, 07:26 p. m.",
+        "openedAt": "26/11/2026 07:08 p. m.",
+        "closedAt": "28/11/2026 07:26 p. m.",
         "operator": "Jesus Arias",
         "initialCash": 0,
         "cashSales": 142000,
@@ -521,8 +521,8 @@
       },
       {
         "id": "ses-1795133628449",
-        "openedAt": "Hoy, 07:13 p. m.",
-        "closedAt": "Hoy, 07:07 p. m.",
+        "openedAt": "19/11/2026 07:13 p. m.",
+        "closedAt": "26/11/2026 07:07 p. m.",
         "operator": "Jesus Arias",
         "initialCash": 0,
         "cashSales": 122500,
@@ -536,8 +536,8 @@
       },
       {
         "id": "ses-1795048305125",
-        "openedAt": "Hoy, 07:31 p. m.",
-        "closedAt": "Hoy, 03:39 p. m.",
+        "openedAt": "18/11/2026 07:31 p. m.",
+        "closedAt": "19/11/2026 03:39 p. m.",
         "operator": "Administrador",
         "initialCash": 0,
         "cashSales": 40000,
@@ -551,8 +551,8 @@
       },
       {
         "id": "ses-1794080788061",
-        "openedAt": "Hoy, 02:46 p. m.",
-        "closedAt": "Hoy, 07:31 p. m.",
+        "openedAt": "07/11/2026 02:46 p. m.",
+        "closedAt": "18/11/2026 07:31 p. m.",
         "operator": "Administrador",
         "initialCash": 150000,
         "cashSales": 10000,
@@ -706,8 +706,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 8",
         "amount": 27000,
-        "time": "03:58 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:58 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795942560040",
@@ -715,8 +716,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 4",
         "amount": 93500,
-        "time": "03:56 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:56 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795942385832",
@@ -724,8 +726,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 7",
         "amount": 103500,
-        "time": "03:53 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:53 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795941224522",
@@ -733,8 +736,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 6",
         "amount": 28000,
-        "time": "03:33 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:33 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795941209408",
@@ -742,8 +746,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 15",
         "amount": 33000,
-        "time": "03:33 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:33 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795941149705",
@@ -751,8 +756,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 5",
         "amount": 18000,
-        "time": "03:32 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:32 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795940694807",
@@ -760,8 +766,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 6",
         "amount": 20000,
-        "time": "03:24 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:24 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795940225235",
@@ -769,8 +776,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 42000,
-        "time": "03:17 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:17 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795939220737",
@@ -778,8 +786,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 5",
         "amount": 18000,
-        "time": "03:00 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 03:00 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795939141347",
@@ -787,8 +796,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 11",
         "amount": 68000,
-        "time": "02:59 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 02:59 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795937956936",
@@ -796,8 +806,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 11",
         "amount": 40000,
-        "time": "02:39 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 02:39 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795934848519",
@@ -805,8 +816,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 12",
         "amount": 18000,
-        "time": "01:47 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 01:47 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795934480666",
@@ -814,8 +826,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 27000,
-        "time": "01:41 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 01:41 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795931958941",
@@ -823,8 +836,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 6",
         "amount": 9000,
-        "time": "12:59 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:59 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795930442830",
@@ -832,8 +846,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 12",
         "amount": 55000,
-        "time": "12:34 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:34 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795930363280",
@@ -841,8 +856,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 17",
         "amount": 9000,
-        "time": "12:32 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:32 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795930016194",
@@ -850,8 +866,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 17",
         "amount": 31000,
-        "time": "12:26 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:26 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795929884609",
@@ -859,8 +876,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 6000,
-        "time": "12:24 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:24 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795929335454",
@@ -868,8 +886,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 7",
         "amount": 60000,
-        "time": "12:15 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:15 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795929167833",
@@ -877,8 +896,9 @@
         "category": "Venta",
         "description": "Pago en efectivo banda",
         "amount": 43500,
-        "time": "12:12 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:12 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795929053847",
@@ -886,8 +906,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 9",
         "amount": 10000,
-        "time": "12:10 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:10 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795928911598",
@@ -895,8 +916,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 10",
         "amount": 42000,
-        "time": "12:08 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:08 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795928682218",
@@ -904,8 +926,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 83000,
-        "time": "12:04 a. m.",
-        "user": "Jesus Arias"
+        "time": "29/11/2026 12:04 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795928228047",
@@ -913,8 +936,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 8",
         "amount": 18500,
-        "time": "11:57 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 11:57 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795927137780",
@@ -922,8 +946,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 5",
         "amount": 4500,
-        "time": "11:38 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 11:38 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795926784855",
@@ -931,8 +956,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 5",
         "amount": 90000,
-        "time": "11:33 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 11:33 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795926185721",
@@ -940,8 +966,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 6",
         "amount": 28000,
-        "time": "11:23 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 11:23 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795926165623",
@@ -949,8 +976,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 3",
         "amount": 23000,
-        "time": "11:22 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 11:22 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795924220742",
@@ -958,8 +986,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 16",
         "amount": 9000,
-        "time": "10:50 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 10:50 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795924087791",
@@ -967,8 +996,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 16",
         "amount": 9000,
-        "time": "10:48 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 10:48 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795918986200",
@@ -976,8 +1006,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 7",
         "amount": 5000,
-        "time": "09:23 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 09:23 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795913480498",
@@ -985,8 +1016,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 10000,
-        "time": "07:51 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:51 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795913314315",
@@ -994,8 +1026,9 @@
         "category": "Otros Gastos",
         "description": "ejemplo",
         "amount": -43000,
-        "time": "07:48 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:48 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795912473612",
@@ -1003,8 +1036,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 28000,
-        "time": "07:34 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:34 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795912320588",
@@ -1012,8 +1046,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 15000,
-        "time": "07:32 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:32 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795911992968",
@@ -1021,8 +1056,9 @@
         "category": "Base Inicial",
         "description": "Apertura de turno (Base: $ 0)",
         "amount": 0,
-        "time": "07:26 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:26 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795911992968"
       },
       {
         "id": "mov-1795911981261",
@@ -1030,8 +1066,9 @@
         "category": "Arqueo de Cierre",
         "description": "Cierre de turno: Contado $ 142.000 (Cuadre exacto)",
         "amount": 0,
-        "time": "07:26 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:26 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795911971291",
@@ -1039,8 +1076,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 4",
         "amount": 27000,
-        "time": "07:26 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:26 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795911955600",
@@ -1048,8 +1086,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 5",
         "amount": 36000,
-        "time": "07:25 p. m.",
-        "user": "Jesus Arias"
+        "time": "28/11/2026 07:25 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795762037243",
@@ -1057,8 +1096,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 5",
         "amount": 36000,
-        "time": "01:47 a. m.",
-        "user": "Jesus Arias"
+        "time": "27/11/2026 01:47 a. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795754456954",
@@ -1066,8 +1106,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 4",
         "amount": 9000,
-        "time": "11:40 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 11:40 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795754450357",
@@ -1075,8 +1116,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 3",
         "amount": 18000,
-        "time": "11:40 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 11:40 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795743167816",
@@ -1084,8 +1126,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 37000,
-        "time": "08:32 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 08:32 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795741873466",
@@ -1093,8 +1136,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 6000,
-        "time": "08:11 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 08:11 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795738094588",
@@ -1102,8 +1146,9 @@
         "category": "Base Inicial",
         "description": "Apertura de turno (Base: $ 0)",
         "amount": 0,
-        "time": "07:08 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 07:08 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795738094588"
       },
       {
         "id": "mov-1795738069867",
@@ -1111,8 +1156,9 @@
         "category": "Arqueo de Cierre",
         "description": "Cierre de turno: Contado $ 122.500 (Cuadre exacto)",
         "amount": 0,
-        "time": "07:07 p. m.",
-        "user": "Jesus Arias"
+        "time": "26/11/2026 07:07 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795666309363",
@@ -1120,8 +1166,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 27000,
-        "time": "11:11 p. m.",
-        "user": "Jesus Arias"
+        "time": "25/11/2026 11:11 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795666296472",
@@ -1129,8 +1176,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 3",
         "amount": 27000,
-        "time": "11:11 p. m.",
-        "user": "Jesus Arias"
+        "time": "25/11/2026 11:11 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795660562809",
@@ -1138,8 +1186,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 20000,
-        "time": "09:36 p. m.",
-        "user": "Jesus Arias"
+        "time": "25/11/2026 09:36 p. m.",
+        "user": "Jesus Arias",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795158712054",
@@ -1147,8 +1196,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 3000,
-        "time": "02:11 a. m.",
-        "user": "Administrador"
+        "time": "20/11/2026 02:11 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795158621261",
@@ -1156,8 +1206,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 45000,
-        "time": "02:10 a. m.",
-        "user": "Administrador"
+        "time": "20/11/2026 02:10 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795157689008",
@@ -1165,8 +1216,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 6",
         "amount": 93000,
-        "time": "01:54 a. m.",
-        "user": "Administrador"
+        "time": "20/11/2026 01:54 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795154481486",
@@ -1174,8 +1226,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 27000,
-        "time": "01:01 a. m.",
-        "user": "Administrador"
+        "time": "20/11/2026 01:01 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795151462064",
@@ -1183,8 +1236,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 5",
         "amount": 9000,
-        "time": "12:11 a. m.",
-        "user": "Administrador"
+        "time": "20/11/2026 12:11 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795149212703",
@@ -1192,8 +1246,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 146500,
-        "time": "11:33 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 11:33 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795149076368",
@@ -1201,8 +1256,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 40000,
-        "time": "11:31 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 11:31 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795145810871",
@@ -1210,8 +1266,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 5",
         "amount": 30000,
-        "time": "10:36 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 10:36 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795143396240",
@@ -1219,8 +1276,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 6",
         "amount": 22500,
-        "time": "09:56 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 09:56 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795133691809",
@@ -1228,8 +1286,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 4",
         "amount": 69000,
-        "time": "07:14 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 07:14 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795133628449",
@@ -1237,8 +1296,9 @@
         "category": "Base Inicial",
         "description": "Apertura de turno (Base: $ 0)",
         "amount": 0,
-        "time": "07:13 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 07:13 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795133628449"
       },
       {
         "id": "mov-1795120761526",
@@ -1246,8 +1306,9 @@
         "category": "Arqueo de Cierre",
         "description": "Cierre de turno: Contado $ 25.000 (Cuadre exacto)",
         "amount": 0,
-        "time": "03:39 p. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 03:39 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795067364909",
@@ -1255,8 +1316,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 5",
         "amount": 18000,
-        "time": "12:49 a. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 12:49 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795066126678",
@@ -1264,8 +1326,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 10000,
-        "time": "12:28 a. m.",
-        "user": "Administrador"
+        "time": "19/11/2026 12:28 a. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795060979883",
@@ -1273,8 +1336,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 12000,
-        "time": "11:02 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 11:02 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795060976402",
@@ -1282,8 +1346,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 2",
         "amount": 15000,
-        "time": "11:02 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 11:02 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795060963061",
@@ -1291,8 +1356,9 @@
         "category": "Otros Gastos",
         "description": "equivocacion de mesa",
         "amount": -15000,
-        "time": "11:02 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 11:02 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795060937120",
@@ -1300,8 +1366,9 @@
         "category": "Venta",
         "description": "Pago en efectivo Mesa 3",
         "amount": 15000,
-        "time": "11:02 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 11:02 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795055577742",
@@ -1309,8 +1376,9 @@
         "category": "Venta Electrónica",
         "description": "Pago Nequi / Daviplata Mesa 2",
         "amount": 18000,
-        "time": "09:32 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 09:32 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795048305125",
@@ -1318,8 +1386,9 @@
         "category": "Base Inicial",
         "description": "Apertura de turno (Base: $ 0)",
         "amount": 0,
-        "time": "07:31 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 07:31 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1795048305125"
       },
       {
         "id": "mov-1795048287826",
@@ -1327,26 +1396,29 @@
         "category": "Arqueo de Cierre",
         "description": "Cierre de turno: Contado $ 160.000 (Cuadre exacto)",
         "amount": 0,
-        "time": "07:31 p. m.",
-        "user": "Administrador"
+        "time": "18/11/2026 07:31 p. m.",
+        "user": "Administrador",
+        "sessionId": "ses-1794080788061"
       },
       {
         "id": "mov-1794084520766",
-        "time": "03:48 p. m.",
+        "time": "07/11/2026 03:48 p. m.",
         "type": "sale",
         "user": "Administrador",
         "amount": 10000,
         "category": "Venta",
-        "description": "Pago en efectivo Mesa 2"
+        "description": "Pago en efectivo Mesa 2",
+        "sessionId": "ses-1794080788061"
       },
       {
         "id": "mov-1794080788061",
-        "time": "02:46 p. m.",
+        "time": "07/11/2026 02:46 p. m.",
         "type": "in",
         "user": "Administrador",
         "amount": 150000,
         "category": "Base Inicial",
-        "description": "Apertura de turno (Base: $ 150.000)"
+        "description": "Apertura de turno (Base: $ 150.000)",
+        "sessionId": "ses-1794080788061"
       }
     ],
     "purchases": [],
@@ -3272,7 +3344,7 @@
     "inventoryMovements": [
       {
         "id": "inv-1794086319466-prod-1794084434457",
-        "time": "Hoy, 04:18 p. m.",
+        "time": "07/11/2026 04:18 p. m.",
         "type": "transfer",
         "user": "Administrador",
         "reason": "Reabastecimiento de Nevera: 18 uds transferidas de Bodega a Nevera",
@@ -3285,7 +3357,7 @@
       },
       {
         "id": "inv-1794086311563-prod-1794084434457",
-        "time": "Hoy, 04:18 p. m.",
+        "time": "07/11/2026 04:18 p. m.",
         "type": "transfer",
         "user": "Administrador",
         "reason": "Reabastecimiento de Nevera: 12 uds transferidas de Bodega a Nevera",
@@ -3298,7 +3370,7 @@
       },
       {
         "id": "inv-1794086305448-prod-1794084434457",
-        "time": "Hoy, 04:18 p. m.",
+        "time": "07/11/2026 04:18 p. m.",
         "type": "adjustment",
         "user": "Administrador",
         "reason": "Ajuste rápido en Bodega (Reserva): +30 uds",
@@ -3311,7 +3383,7 @@
       },
       {
         "id": "inv-1794084541651-prod-1794084434457",
-        "time": "Hoy, 03:49 p. m.",
+        "time": "07/11/2026 03:49 p. m.",
         "type": "transfer",
         "user": "Administrador",
         "reason": "Reabastecimiento de Nevera: 6 uds transferidas de Bodega a Nevera",
@@ -3355,7 +3427,7 @@
         "isDefault": true
       }
     ],
-    "updatedAt": "2026-11-29T09:26:51.020Z"
+    "updatedAt": "2026-11-29T09:51:05.185Z"
   },
   "deletedAccounts": []
 }

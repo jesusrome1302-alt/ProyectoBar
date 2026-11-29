@@ -115,19 +115,26 @@ export default function CobroPage() {
     setShowTicketModal(true)
   }
 
-  // Registrar pago o abono
+  // Registrar pago o abono (guardando fecha y hora real y vinculando al turno de caja actual)
   const handleRegisterPayment = () => {
     if (!currentAccount || effectiveAmount <= 0) return
 
     const data = loadBarData()
     const now = new Date()
-    const timeStr = now.toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
+    const nowTs = now.getTime()
+    const datePart = now.toLocaleDateString('es-CO', {
+      day: '2-digit',
+      month: '2-digit',
+      year: 'numeric',
+    })
+    const timePart = now.toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
+    const fullTimeStr = `${datePart} ${timePart}`
 
     const paymentRecord: PaymentRecord = {
-      id: 'pay-' + Date.now(),
+      id: 'pay-' + nowTs,
       method: paymentMethod,
       amount: effectiveAmount,
-      timestamp: timeStr,
+      timestamp: fullTimeStr,
       operator: data.operatorName,
     }
 
@@ -152,24 +159,26 @@ export default function CobroPage() {
       data.cash.cashSales += effectiveAmount
       data.cash.expectedCash += effectiveAmount
       data.movements.unshift({
-        id: 'mov-' + Date.now(),
+        id: 'mov-' + nowTs,
         type: 'sale',
         category: 'Venta',
         description: `Pago en efectivo ${currentAccount.name}`,
         amount: effectiveAmount,
-        time: timeStr,
+        time: fullTimeStr,
         user: data.operatorName,
+        sessionId: data.cash.currentSessionId,
       })
     } else {
       data.cash.electronicSales += effectiveAmount
       data.movements.unshift({
-        id: 'mov-' + Date.now(),
+        id: 'mov-' + nowTs,
         type: 'sale',
         category: 'Venta Electrónica',
         description: `Pago ${paymentMethod} ${currentAccount.name}`,
         amount: effectiveAmount,
-        time: timeStr,
+        time: fullTimeStr,
         user: data.operatorName,
+        sessionId: data.cash.currentSessionId,
       })
     }
 

@@ -26,6 +26,7 @@ import {
   closeCashShift,
   addCashMovement,
   resetBarData,
+  extractTimestampFromId,
   CashSessionRecord,
   CashMovementRecord,
 } from '@/lib/barState'
@@ -35,6 +36,21 @@ export default function CajaPage() {
   const cash = barData.cash
   const movements = barData.movements || []
   const sessions = barData.sessions || []
+  const [movementScope, setMovementScope] = useState<'current' | 'all'>('current')
+
+  // Filtrar movimientos que pertenecen exclusivamente al turno actual (para no mezclar movimientos de días anteriores en el turno de hoy)
+  const currentSessionOpenTs = extractTimestampFromId(cash.currentSessionId)
+  const currentShiftMovements = movements.filter((m) => {
+    if (cash.currentSessionId && m.sessionId) {
+      return m.sessionId === cash.currentSessionId
+    }
+    const movTs = extractTimestampFromId(m.id)
+    if (currentSessionOpenTs > 0 && movTs > 0) {
+      return movTs >= currentSessionOpenTs - 2000
+    }
+    return true
+  })
+  const visibleMovements = movementScope === 'current' && cash.status === 'open' ? currentShiftMovements : movements
 
   // Estados de modales
   const [showOpenModal, setShowOpenModal] = useState<boolean>(false)
@@ -392,18 +408,48 @@ export default function CajaPage() {
 
         {/* Historial de Movimientos de la Sesión Actual */}
         <div className="lg:col-span-7 space-y-3">
-          <div className="flex items-center justify-between">
-            <h3 className="text-xs font-bold text-zinc-400 uppercase tracking-wider">
-              Movimientos del Turno ({movements.length})
-            </h3>
-            <span className="text-[11px] text-zinc-500 font-medium">Cronológico en vivo</span>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 className="text-xs font-bold text-zinc-300 uppercase tracking-wider">
+                {movementScope === 'current' && cash.status === 'open'
+                  ? `Movimientos del Turno Actual (${currentShiftMovements.length})`
+                  : `Historial de Movimientos Todos los Días (${movements.length})`}
+              </h3>
+              <span className="text-[11px] text-zinc-500 font-medium">
+                Cada movimiento registra su fecha y hora exacta
+              </span>
+            </div>
+            <div className="flex items-center bg-zinc-900 border border-zinc-800 rounded-xl p-0.5 text-[11px] font-bold">
+              <button
+                type="button"
+                onClick={() => setMovementScope('current')}
+                className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
+                  movementScope === 'current'
+                    ? 'bg-emerald-600 text-white'
+                    : 'text-zinc-400 hover:text-white'
+                }`}
+              >
+                Turno Actual ({currentShiftMovements.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => setMovementScope('all')}
+                className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
+                  movementScope === 'all'
+                    ? 'bg-amber-600 text-white'
+                    : 'text-zinc-400 hover:text-white'
+                }`}
+              >
+                Todos los Días ({movements.length})
+              </button>
+            </div>
           </div>
 
           <div className="rock-card rounded-2xl overflow-hidden divide-y divide-zinc-800/80 max-h-96 overflow-y-auto">
-            {movements.length === 0 ? (
+            {visibleMovements.length === 0 ? (
               <p className="p-8 text-center text-xs text-zinc-500">No hay movimientos registrados en este turno.</p>
             ) : (
-              movements.map((m: CashMovementRecord) => (
+              visibleMovements.map((m: CashMovementRecord) => (
                 <div key={m.id} className="p-3.5 flex items-center justify-between hover:bg-zinc-900/40 transition-colors">
                   <div className="flex items-center space-x-3">
                     <div
@@ -420,7 +466,7 @@ export default function CajaPage() {
                     <div>
                       <p className="text-xs font-bold text-white leading-snug">{m.description}</p>
                       <p className="text-[10px] text-zinc-400 mt-0.5">
-                        <span className="text-zinc-500 font-mono">{m.time}</span> • {m.category || 'Operación'} • Por{' '}
+                        <span className="text-amber-400/90 font-mono font-semibold">{m.time}</span> • {m.category || 'Operación'} • Por{' '}
                         {m.user}
                       </p>
                     </div>
@@ -459,11 +505,17 @@ export default function CajaPage() {
               const diff = s.difference || 0
               const isExact = diff === 0
               const isSurplus = diff > 0
+              const openDateBadge = (s.openedAt || '').includes('/')
+                ? s.openedAt.split(' ')[0]
+                : 'Turno Cerrado'
 
               return (
                 <div key={s.id} className="rock-card p-4 rounded-2xl border border-zinc-800 space-y-3 hover:border-zinc-700 transition-colors">
                   <div className="flex items-center justify-between pb-2 border-b border-zinc-800">
                     <div>
+                      <span className="inline-block text-[10px] font-black text-amber-400 bg-amber-500/10 border border-amber-500/30 px-2 py-0.5 rounded-md mb-1">
+                        📅 Turno del {openDateBadge}
+                      </span>
                       <span className="text-[10px] font-mono text-zinc-500 block">{s.id}</span>
                       <span className="text-xs font-bold text-white">{s.operator}</span>
                     </div>
@@ -482,12 +534,12 @@ export default function CajaPage() {
 
                   <div className="text-xs space-y-1 text-zinc-400">
                     <div className="flex justify-between">
-                      <span>Apertura:</span>
-                      <span className="text-zinc-200">{s.openedAt}</span>
+                      <span>Fecha/Hora Apertura:</span>
+                      <span className="text-zinc-200 font-mono text-[11px]">{s.openedAt}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span>Cierre:</span>
-                      <span className="text-zinc-200">{s.closedAt || 'N/A'}</span>
+                      <span>Fecha/Hora Cierre:</span>
+                      <span className="text-zinc-200 font-mono text-[11px]">{s.closedAt || 'N/A'}</span>
                     </div>
                     <div className="flex justify-between">
                       <span>Base Inicial:</span>

@@ -80,6 +80,7 @@ export interface CashMovementRecord {
   amount: number
   time: string
   user: string
+  sessionId?: string
 }
 
 export interface SupplierState {
@@ -524,6 +525,30 @@ export const DEFAULT_BAR_DATA: BarData = {
 let cachedData: BarData = DEFAULT_BAR_DATA
 let cachedRaw: string | null = null
 const listeners = new Set<() => void>()
+
+// Extraer timestamp en milisegundos embebido en IDs tipo "ses-1795738094588", "mov-1795942703041", "inv-1795912726663-..."
+export function extractTimestampFromId(id?: string): number {
+  if (!id) return 0
+  const m = String(id).match(/(\d{13})/)
+  if (!m) return 0
+  const ts = Number(m[1])
+  return ts > 1700000000000 ? ts : 0
+}
+
+// Formatear fecha y hora real colombiana (DD/MM/YYYY hh:mm a. m./p. m.) para que los cuadres de días distintos NUNCA digan todos "Hoy"
+export function formatRealDateTimeCO(dateOrTs: Date | number = new Date()): string {
+  const d = typeof dateOrTs === 'number' ? new Date(dateOrTs) : dateOrTs
+  const datePart = d.toLocaleDateString('es-CO', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  })
+  const timePart = d.toLocaleTimeString('es-CO', {
+    hour: '2-digit',
+    minute: '2-digit',
+  })
+  return `${datePart} ${timePart}`
+}
 
 // Snapshot real recuperado del 18 y 19 de noviembre (6 productos reales, 15 facturas cerradas, 23 movimientos, 2 cierres de turno, caja activa $122.500/$362.500, 7 descuentos y foto de perfil)
 const RECOVERED_NOV18_19_SNAPSHOT = recoveredYisusSnapshotRaw as unknown as FullBarCloudSnapshot
@@ -1001,7 +1026,129 @@ export function loadBarData(): BarData {
       })
     }
 
-    if (wasRecovered) {
+    // Normalizar fechas reales de todos los Cuadres de Caja (sessions), Turno Activo (cash), Movimientos (movements) y Kardex
+    // Reemplaza textos ambiguos como "Hoy, 07:13 p. m." o solo hora "03:58 a. m." por la fecha real exacta (DD/MM/YYYY hh:mm) extraída de su ID
+    let datesNormalized = false
+    const closeMovements = (parsed.movements || [])
+      .filter((m) => m.category === 'Arqueo de Cierre')
+      .map((m) => ({ id: m.id, ts: extractTimestampFromId(m.id) }))
+      .filter((m) => m.ts > 0)
+      .sort((a, b) => a.ts - b.ts)
+
+    const sessionWindows: Array<{ id: string; openTs: number; closeTs: number }> = []
+
+    if (Array.isArray(parsed.sessions)) {
+      const sortedSessionsAsc = [...parsed.sessions]
+        .map((s) => ({ s, openTs: extractTimestampFromId(s.id) }))
+        .sort((a, b) => a.openTs - b.openTs)
+
+      const closeTsBySessionId = new Map<string, number>()
+      for (let i = 0; i < sortedSessionsAsc.length; i++) {
+        const cur = sortedSessionsAsc[i]
+        const nextOpenTs = sortedSessionsAsc[i + 1]?.openTs || Infinity
+        if (cur.openTs > 0) {
+          const matchingClose = closeMovements.find(
+            (cm) => cm.ts >= cur.openTs && cm.ts <= nextOpenTs + 5000
+          )
+          const resolvedCloseTs =
+            matchingClose?.ts ||
+            (nextOpenTs < Infinity ? nextOpenTs - 15000 : cur.openTs + 6 * 3600 * 1000)
+          closeTsBySessionId.set(cur.s.id, resolvedCloseTs)
+          sessionWindows.push({
+            id: cur.s.id,
+            openTs: cur.openTs,
+            closeTs: resolvedCloseTs,
+          })
+        }
+      }
+
+      parsed.sessions = parsed.sessions.map((s) => {
+        const openTs = extractTimestampFromId(s.id)
+        let newOpenedAt = s.openedAt || ''
+        let newClosedAt = s.closedAt || ''
+
+        if (openTs > 0 && (!newOpenedAt || newOpenedAt.startsWith('Hoy') || !newOpenedAt.includes('/'))) {
+          newOpenedAt = formatRealDateTimeCO(openTs)
+          datesNormalized = true
+        }
+        if (
+          s.status === 'closed' &&
+          (!newClosedAt || newClosedAt.startsWith('Hoy') || !newClosedAt.includes('/'))
+        ) {
+          const cTs = closeTsBySessionId.get(s.id)
+          if (cTs && cTs > 0) {
+            newClosedAt = formatRealDateTimeCO(cTs)
+            datesNormalized = true
+          }
+        }
+        return {
+          ...s,
+          openedAt: newOpenedAt,
+          closedAt: newClosedAt || s.closedAt,
+        }
+      })
+    }
+
+    if (parsed.cash) {
+      const activeOpenTs = extractTimestampFromId(parsed.cash.currentSessionId)
+      if (activeOpenTs > 0) {
+        sessionWindows.push({
+          id: parsed.cash.currentSessionId!,
+          openTs: activeOpenTs,
+          closeTs: Infinity,
+        })
+        if (
+          !parsed.cash.openedAt ||
+          parsed.cash.openedAt.startsWith('Hoy') ||
+          !parsed.cash.openedAt.includes('/')
+        ) {
+          parsed.cash.openedAt = formatRealDateTimeCO(activeOpenTs)
+          datesNormalized = true
+        }
+      }
+    }
+
+    if (Array.isArray(parsed.movements)) {
+      parsed.movements = parsed.movements.map((m) => {
+        const movTs = extractTimestampFromId(m.id)
+        let nextTime = m.time || ''
+        let nextSessionId = m.sessionId
+        if (movTs > 0 && (!nextTime || nextTime.startsWith('Hoy') || !nextTime.includes('/'))) {
+          nextTime = formatRealDateTimeCO(movTs)
+          datesNormalized = true
+        }
+        if (!nextSessionId && movTs > 0 && sessionWindows.length > 0) {
+          const matchedWin = sessionWindows.find(
+            (w) => movTs >= w.openTs - 2000 && movTs <= w.closeTs + 2000
+          )
+          if (matchedWin) {
+            nextSessionId = matchedWin.id
+            datesNormalized = true
+          }
+        }
+        return {
+          ...m,
+          time: nextTime,
+          sessionId: nextSessionId,
+        }
+      })
+    }
+
+    if (Array.isArray(parsed.inventoryMovements)) {
+      parsed.inventoryMovements = parsed.inventoryMovements.map((inv) => {
+        const invTs = extractTimestampFromId(inv.id)
+        if (invTs > 0 && (!inv.time || inv.time.startsWith('Hoy') || !inv.time.includes('/'))) {
+          datesNormalized = true
+          return {
+            ...inv,
+            time: formatRealDateTimeCO(invTs),
+          }
+        }
+        return inv
+      })
+    }
+
+    if (wasRecovered || datesNormalized) {
       const recoveredStr = JSON.stringify(parsed)
       cachedRaw = recoveredStr
       localStorage.setItem(STORAGE_KEY, recoveredStr)
@@ -1650,8 +1797,7 @@ export function transferStockToNevera(productId: string, quantity: number): bool
   if (quantity <= 0) return false
   const data = loadBarData()
   let transferred = false
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
-  const dateStr = `Hoy, ${timeNow}`
+  const dateStr = formatRealDateTimeCO(new Date())
   const user = data.operatorName || 'Personal de Barra'
 
   data.products = (data.products || INITIAL_PRODUCTS).map((p) => {
@@ -1724,8 +1870,7 @@ export function adjustProductStock(
 ): void {
   if (delta === 0) return
   const data = loadBarData()
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
-  const dateStr = `Hoy, ${timeNow}`
+  const dateStr = formatRealDateTimeCO(new Date())
   const user = data.operatorName || 'Personal de Barra'
 
   data.products = (data.products || INITIAL_PRODUCTS).map((p) => {
@@ -2589,11 +2734,12 @@ export function clearTableOrder(tableId: number): void {
   saveBarData(data)
 }
 
-// Apertura de turno de caja
+// Apertura de turno de caja (guardando fecha y hora completa real DD/MM/YYYY hh:mm)
 export function openCashShift(initialBase: number, operatorName?: string): CashSessionRecord {
   const data = loadBarData()
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
-  const sessionId = 'ses-' + Date.now()
+  const nowTs = Date.now()
+  const fullDateTime = formatRealDateTimeCO(nowTs)
+  const sessionId = 'ses-' + nowTs
   const operator = operatorName || data.operatorName || 'Cajero Principal'
 
   data.cash = {
@@ -2603,25 +2749,26 @@ export function openCashShift(initialBase: number, operatorName?: string): CashS
     expenses: 0,
     expectedCash: initialBase,
     status: 'open',
-    openedAt: timeNow,
+    openedAt: fullDateTime,
     currentSessionId: sessionId,
   }
 
   const openMovement: CashMovementRecord = {
-    id: 'mov-' + Date.now(),
+    id: 'mov-' + nowTs,
     type: 'in',
     category: 'Base Inicial',
     description: `Apertura de turno (Base: $ ${initialBase.toLocaleString('es-CO')})`,
     amount: initialBase,
-    time: timeNow,
+    time: fullDateTime,
     user: operator,
+    sessionId,
   }
 
   data.movements = [openMovement, ...(data.movements || [])]
 
   const newSession: CashSessionRecord = {
     id: sessionId,
-    openedAt: `Hoy, ${timeNow}`,
+    openedAt: fullDateTime,
     operator,
     initialCash: initialBase,
     cashSales: 0,
@@ -2635,17 +2782,26 @@ export function openCashShift(initialBase: number, operatorName?: string): CashS
   return newSession
 }
 
-// Cierre de turno de caja y arqueo
+// Cierre de turno de caja y arqueo (conservando la fecha real de apertura y guardando la fecha real de cierre)
 export function closeCashShift(actualCash: number, notes?: string): CashSessionRecord {
   const data = loadBarData()
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
+  const nowTs = Date.now()
+  const fullCloseDateTime = formatRealDateTimeCO(nowTs)
   const expected = data.cash.expectedCash
   const difference = actualCash - expected
+  const sessionId = data.cash.currentSessionId || ('ses-' + nowTs)
+  const openTs = extractTimestampFromId(sessionId)
+  const realOpenedAt =
+    data.cash.openedAt && data.cash.openedAt.includes('/') && !data.cash.openedAt.startsWith('Hoy')
+      ? data.cash.openedAt
+      : openTs > 0
+      ? formatRealDateTimeCO(openTs)
+      : fullCloseDateTime
 
   const closedSession: CashSessionRecord = {
-    id: data.cash.currentSessionId || ('ses-' + Date.now()),
-    openedAt: data.cash.openedAt.startsWith('Hoy') ? data.cash.openedAt : `Hoy, ${data.cash.openedAt}`,
-    closedAt: `Hoy, ${timeNow}`,
+    id: sessionId,
+    openedAt: realOpenedAt,
+    closedAt: fullCloseDateTime,
     operator: data.operatorName || 'Cajero Principal',
     initialCash: data.cash.initialCash,
     cashSales: data.cash.cashSales,
@@ -2662,13 +2818,14 @@ export function closeCashShift(actualCash: number, notes?: string): CashSessionR
   data.cash.status = 'closed'
 
   const closeMovement: CashMovementRecord = {
-    id: 'mov-' + Date.now(),
+    id: 'mov-' + nowTs,
     type: 'out',
     category: 'Arqueo de Cierre',
     description: `Cierre de turno: Contado $ ${actualCash.toLocaleString('es-CO')} (${difference === 0 ? 'Cuadre exacto' : difference > 0 ? 'Sobrante' : 'Faltante'})`,
     amount: 0,
-    time: timeNow,
+    time: fullCloseDateTime,
     user: data.operatorName,
+    sessionId,
   }
 
   data.movements = [closeMovement, ...(data.movements || [])]
@@ -2677,10 +2834,11 @@ export function closeCashShift(actualCash: number, notes?: string): CashSessionR
   return closedSession
 }
 
-// Registro de gastos o ingresos menores de caja
+// Registro de gastos o ingresos menores de caja (con fecha real y vinculado al turno activo)
 export function addCashMovement(type: 'in' | 'out', category: string, amount: number, description: string): void {
   const data = loadBarData()
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
+  const nowTs = Date.now()
+  const fullDateTime = formatRealDateTimeCO(nowTs)
 
   if (type === 'out') {
     data.cash.expenses += amount
@@ -2690,13 +2848,14 @@ export function addCashMovement(type: 'in' | 'out', category: string, amount: nu
   }
 
   const movement: CashMovementRecord = {
-    id: 'mov-' + Date.now(),
+    id: 'mov-' + nowTs,
     type,
     category,
     description,
     amount: type === 'out' ? -amount : amount,
-    time: timeNow,
+    time: fullDateTime,
     user: data.operatorName,
+    sessionId: data.cash.currentSessionId,
   }
 
   data.movements = [movement, ...(data.movements || [])]
@@ -2739,8 +2898,7 @@ export function deleteSupplier(id: string): void {
 // Registrar una compra de reabastecimiento a proveedor
 export function registerPurchase(purchaseData: Omit<PurchaseRecord, 'id' | 'date' | 'user'>): PurchaseRecord {
   const data = loadBarData()
-  const timeNow = new Date().toLocaleTimeString('es-CO', { hour: '2-digit', minute: '2-digit' })
-  const dateStr = `Hoy, ${timeNow}`
+  const dateStr = formatRealDateTimeCO(new Date())
   const user = data.operatorName || 'Cajero Principal'
   const purchaseId = 'OC-' + (100 + (data.purchases?.length || 0) + 1)
 
@@ -2798,8 +2956,9 @@ export function registerPurchase(purchaseData: Omit<PurchaseRecord, 'id' | 'date
       category: 'Pago Proveedor',
       description: `Compra ${purchaseId} a ${purchaseData.supplierName}`,
       amount: -purchaseData.totalAmount,
-      time: timeNow,
+      time: dateStr,
       user,
+      sessionId: data.cash.currentSessionId,
     })
   }
 
